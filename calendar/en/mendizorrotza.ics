@@ -27,63 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mendizorrotza-20261105-1@swim-time
-DTSTAMP:20261105T210203Z
-DTSTART;TZID=Europe/Madrid:20261105T060000
-DTEND;TZID=Europe/Madrid:20261105T070000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.D. Mendizorrotza: on a typical Thursday there are about 15 pe
- ople at this time. It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_5a9799f5_12dc5ee1ab6__7fbf
-LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
- a-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
- n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
- TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mendizorrotza-20261105-2@swim-time
-DTSTAMP:20261105T210203Z
-DTSTART;TZID=Europe/Madrid:20261105T080000
-DTEND;TZID=Europe/Madrid:20261105T090000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.D. Mendizorrotza: on a typical Thursday there are about 50 pe
- ople at this time. It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_5a9799f5_12dc5ee1ab6__7fbf
-LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
- a-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
- n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
- TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mendizorrotza-20261105-3@swim-time
-DTSTAMP:20261105T210203Z
-DTSTART;TZID=Europe/Madrid:20261105T140000
-DTEND;TZID=Europe/Madrid:20261105T150000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.D. Mendizorrotza: on a typical Thursday there are about 50 pe
- ople at this time. It is the #3 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_5a9799f5_12dc5ee1ab6__7fbf
-LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
- a-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
- n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
- TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mendizorrotza-20261106-1@swim-time
 DTSTAMP:20261106T210132Z
 DTSTART;TZID=Europe/Madrid:20261106T060000
@@ -1681,7 +1624,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261204-1@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261204T060000
 DTEND;TZID=Europe/Madrid:20261204T070000
 SUMMARY:Pool (Quiet hour #1)
@@ -1700,11 +1643,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261204-2@swim-time
-DTSTAMP:20261203T210210Z
-DTSTART;TZID=Europe/Madrid:20261204T080000
-DTEND;TZID=Europe/Madrid:20261204T090000
+DTSTAMP:20261204T210126Z
+DTSTART;TZID=Europe/Madrid:20261204T143000
+DTEND;TZID=Europe/Madrid:20261204T153000
 SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.D. Mendizorrotza: on a typical Friday there are about 52 peop
+DESCRIPTION:C.D. Mendizorrotza: on a typical Friday there are about 50 peop
  le at this time. It is the #2 quietest hour of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_5a9799f5_12dc5ee1ab6__7fbf
@@ -1719,11 +1662,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261204-3@swim-time
-DTSTAMP:20261203T210210Z
-DTSTART;TZID=Europe/Madrid:20261204T143000
-DTEND;TZID=Europe/Madrid:20261204T153000
+DTSTAMP:20261204T210126Z
+DTSTART;TZID=Europe/Madrid:20261204T080000
+DTEND;TZID=Europe/Madrid:20261204T090000
 SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.D. Mendizorrotza: on a typical Friday there are about 53 peop
+DESCRIPTION:C.D. Mendizorrotza: on a typical Friday there are about 52 peop
  le at this time. It is the #3 quietest hour of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_5a9799f5_12dc5ee1ab6__7fbf
@@ -1738,7 +1681,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261205-1@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261205T203000
 DTEND;TZID=Europe/Madrid:20261205T213000
 SUMMARY:Pool (Quiet hour #1)
@@ -1757,7 +1700,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261205-2@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261205T150000
 DTEND;TZID=Europe/Madrid:20261205T160000
 SUMMARY:Pool (Quiet hour #2)
@@ -1776,7 +1719,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261205-3@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261205T170000
 DTEND;TZID=Europe/Madrid:20261205T180000
 SUMMARY:Pool (Quiet hour #3)
@@ -1795,7 +1738,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261206-1@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261206T080000
 DTEND;TZID=Europe/Madrid:20261206T090000
 SUMMARY:Pool (Quiet hour #1)
@@ -1814,7 +1757,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261206-2@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261206T153000
 DTEND;TZID=Europe/Madrid:20261206T163000
 SUMMARY:Pool (Quiet hour #2)
@@ -1833,7 +1776,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261206-3@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261206T203000
 DTEND;TZID=Europe/Madrid:20261206T213000
 SUMMARY:Pool (Quiet hour #3)
@@ -1852,7 +1795,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261207-1@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261207T060000
 DTEND;TZID=Europe/Madrid:20261207T070000
 SUMMARY:Pool (Quiet hour #1)
@@ -1871,7 +1814,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261207-2@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261207T140000
 DTEND;TZID=Europe/Madrid:20261207T150000
 SUMMARY:Pool (Quiet hour #2)
@@ -1890,7 +1833,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261207-3@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261207T080000
 DTEND;TZID=Europe/Madrid:20261207T090000
 SUMMARY:Pool (Quiet hour #3)
@@ -1909,7 +1852,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261208-1@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261208T060000
 DTEND;TZID=Europe/Madrid:20261208T070000
 SUMMARY:Pool (Quiet hour #1)
@@ -1928,7 +1871,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261208-2@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261208T140000
 DTEND;TZID=Europe/Madrid:20261208T150000
 SUMMARY:Pool (Quiet hour #2)
@@ -1947,7 +1890,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261208-3@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261208T080000
 DTEND;TZID=Europe/Madrid:20261208T090000
 SUMMARY:Pool (Quiet hour #3)
@@ -1966,7 +1909,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261209-1@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261209T060000
 DTEND;TZID=Europe/Madrid:20261209T070000
 SUMMARY:Pool (Quiet hour #1)
@@ -1985,7 +1928,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261209-2@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261209T080000
 DTEND;TZID=Europe/Madrid:20261209T090000
 SUMMARY:Pool (Quiet hour #2)
@@ -2004,12 +1947,69 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261209-3@swim-time
-DTSTAMP:20261203T210210Z
+DTSTAMP:20261204T210126Z
 DTSTART;TZID=Europe/Madrid:20261209T143000
 DTEND;TZID=Europe/Madrid:20261209T153000
 SUMMARY:Pool (Quiet hour #3)
 DESCRIPTION:C.D. Mendizorrotza: on a typical Wednesday there are about 75 p
  eople at this time. It is the #3 quietest hour of the day.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_5a9799f5_12dc5ee1ab6__7fbf
+LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
+ a-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
+ n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
+ TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mendizorrotza-20261210-1@swim-time
+DTSTAMP:20261204T210126Z
+DTSTART;TZID=Europe/Madrid:20261210T060000
+DTEND;TZID=Europe/Madrid:20261210T070000
+SUMMARY:Pool (Quiet hour #1)
+DESCRIPTION:C.D. Mendizorrotza: on a typical Thursday there are about 18 pe
+ ople at this time. It is the #1 quietest hour of the day.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_5a9799f5_12dc5ee1ab6__7fbf
+LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
+ a-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
+ n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
+ TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mendizorrotza-20261210-2@swim-time
+DTSTAMP:20261204T210126Z
+DTSTART;TZID=Europe/Madrid:20261210T080000
+DTEND;TZID=Europe/Madrid:20261210T090000
+SUMMARY:Pool (Quiet hour #2)
+DESCRIPTION:C.D. Mendizorrotza: on a typical Thursday there are about 49 pe
+ ople at this time. It is the #2 quietest hour of the day.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_5a9799f5_12dc5ee1ab6__7fbf
+LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
+ a-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
+ n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
+ TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mendizorrotza-20261210-3@swim-time
+DTSTAMP:20261204T210126Z
+DTSTART;TZID=Europe/Madrid:20261210T140000
+DTEND;TZID=Europe/Madrid:20261210T150000
+SUMMARY:Pool (Quiet hour #3)
+DESCRIPTION:C.D. Mendizorrotza: on a typical Thursday there are about 50 pe
+ ople at this time. It is the #3 quietest hour of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_5a9799f5_12dc5ee1ab6__7fbf
 LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
