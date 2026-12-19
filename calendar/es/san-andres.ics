@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:san-andres-20261120-1@swim-time
-DTSTAMP:20261120T210130Z
-DTSTART;TZID=Europe/Madrid:20261120T080000
-DTEND;TZID=Europe/Madrid:20261120T090000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:Pol. San Andrés: un viernes típico hay unas 24 personas en es
- ta hora (aforo 180). Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_2_1
-LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
- San Andrés":geo:42.85535,-2.68372
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:san-andres-20261120-2@swim-time
-DTSTAMP:20261120T210130Z
-DTSTART;TZID=Europe/Madrid:20261120T143000
-DTEND;TZID=Europe/Madrid:20261120T153000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. San Andrés: un viernes típico hay unas 26 personas en es
- ta hora (aforo 180). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_2_1
-LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
- San Andrés":geo:42.85535,-2.68372
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:san-andres-20261120-3@swim-time
-DTSTAMP:20261120T210130Z
-DTSTART;TZID=Europe/Madrid:20261120T100000
-DTEND;TZID=Europe/Madrid:20261120T110000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. San Andrés: un viernes típico hay unas 28 personas en es
- ta hora (aforo 180). Es la 3ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_2_1
-LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
- San Andrés":geo:42.85535,-2.68372
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:san-andres-20261121-1@swim-time
 DTSTAMP:20261121T210146Z
 DTSTART;TZID=Europe/Madrid:20261121T090000
@@ -1594,7 +1540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261219-1@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261219T090000
 DTEND;TZID=Europe/Madrid:20261219T100000
 SUMMARY:Piscina (Hora tranquila #1)
@@ -1612,11 +1558,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261219-2@swim-time
-DTSTAMP:20261218T210111Z
-DTSTART;TZID=Europe/Madrid:20261219T163000
-DTEND;TZID=Europe/Madrid:20261219T173000
+DTSTAMP:20261219T210115Z
+DTSTART;TZID=Europe/Madrid:20261219T150000
+DTEND;TZID=Europe/Madrid:20261219T160000
 SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. San Andrés: un sábado típico hay unas 25 personas en es
+DESCRIPTION:Pol. San Andrés: un sábado típico hay unas 26 personas en es
  ta hora (aforo 180). Es la 2ª hora más tranquila del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_2_1
@@ -1630,11 +1576,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261219-3@swim-time
-DTSTAMP:20261218T210111Z
-DTSTART;TZID=Europe/Madrid:20261219T143000
-DTEND;TZID=Europe/Madrid:20261219T153000
+DTSTAMP:20261219T210115Z
+DTSTART;TZID=Europe/Madrid:20261219T170000
+DTEND;TZID=Europe/Madrid:20261219T180000
 SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. San Andrés: un sábado típico hay unas 25 personas en es
+DESCRIPTION:Pol. San Andrés: un sábado típico hay unas 29 personas en es
  ta hora (aforo 180). Es la 3ª hora más tranquila del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_2_1
@@ -1648,7 +1594,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261220-1@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261220T093000
 DTEND;TZID=Europe/Madrid:20261220T103000
 SUMMARY:Piscina (Hora tranquila #1)
@@ -1666,7 +1612,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261220-2@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261220T160000
 DTEND;TZID=Europe/Madrid:20261220T170000
 SUMMARY:Piscina (Hora tranquila #2)
@@ -1684,7 +1630,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261220-3@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261220T140000
 DTEND;TZID=Europe/Madrid:20261220T150000
 SUMMARY:Piscina (Hora tranquila #3)
@@ -1702,7 +1648,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261221-1@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261221T140000
 DTEND;TZID=Europe/Madrid:20261221T150000
 SUMMARY:Piscina (Hora tranquila #1)
@@ -1720,7 +1666,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261221-2@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261221T100000
 DTEND;TZID=Europe/Madrid:20261221T110000
 SUMMARY:Piscina (Hora tranquila #2)
@@ -1738,7 +1684,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261221-3@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261221T160000
 DTEND;TZID=Europe/Madrid:20261221T170000
 SUMMARY:Piscina (Hora tranquila #3)
@@ -1756,7 +1702,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261222-1@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261222T100000
 DTEND;TZID=Europe/Madrid:20261222T110000
 SUMMARY:Piscina (Hora tranquila #1)
@@ -1774,7 +1720,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261222-2@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261222T150000
 DTEND;TZID=Europe/Madrid:20261222T160000
 SUMMARY:Piscina (Hora tranquila #2)
@@ -1792,7 +1738,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261222-3@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261222T130000
 DTEND;TZID=Europe/Madrid:20261222T140000
 SUMMARY:Piscina (Hora tranquila #3)
@@ -1810,7 +1756,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261223-1@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261223T100000
 DTEND;TZID=Europe/Madrid:20261223T110000
 SUMMARY:Piscina (Hora tranquila #1)
@@ -1828,7 +1774,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261223-2@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261223T150000
 DTEND;TZID=Europe/Madrid:20261223T160000
 SUMMARY:Piscina (Hora tranquila #2)
@@ -1846,7 +1792,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261223-3@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261223T080000
 DTEND;TZID=Europe/Madrid:20261223T090000
 SUMMARY:Piscina (Hora tranquila #3)
@@ -1864,7 +1810,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261224-1@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261224T133000
 DTEND;TZID=Europe/Madrid:20261224T143000
 SUMMARY:Piscina (Hora tranquila #1)
@@ -1882,7 +1828,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261224-2@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261224T153000
 DTEND;TZID=Europe/Madrid:20261224T163000
 SUMMARY:Piscina (Hora tranquila #2)
@@ -1900,12 +1846,66 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261224-3@swim-time
-DTSTAMP:20261218T210111Z
+DTSTAMP:20261219T210115Z
 DTSTART;TZID=Europe/Madrid:20261224T100000
 DTEND;TZID=Europe/Madrid:20261224T110000
 SUMMARY:Piscina (Hora tranquila #3)
 DESCRIPTION:Pol. San Andrés: un jueves típico hay unas 23 personas en est
  a hora (aforo 180). Es la 3ª hora más tranquila del día.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_8_3_2_1
+LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
+ Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
+ San Andrés":geo:42.85535,-2.68372
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:san-andres-20261225-1@swim-time
+DTSTAMP:20261219T210115Z
+DTSTART;TZID=Europe/Madrid:20261225T143000
+DTEND;TZID=Europe/Madrid:20261225T153000
+SUMMARY:Piscina (Hora tranquila #1)
+DESCRIPTION:Pol. San Andrés: un viernes típico hay unas 23 personas en es
+ ta hora (aforo 180). Es la 1ª hora más tranquila del día.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_8_3_2_1
+LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
+ Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
+ San Andrés":geo:42.85535,-2.68372
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:san-andres-20261225-2@swim-time
+DTSTAMP:20261219T210115Z
+DTSTART;TZID=Europe/Madrid:20261225T100000
+DTEND;TZID=Europe/Madrid:20261225T110000
+SUMMARY:Piscina (Hora tranquila #2)
+DESCRIPTION:Pol. San Andrés: un viernes típico hay unas 27 personas en es
+ ta hora (aforo 180). Es la 2ª hora más tranquila del día.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_8_3_2_1
+LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
+ Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
+ San Andrés":geo:42.85535,-2.68372
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:san-andres-20261225-3@swim-time
+DTSTAMP:20261219T210115Z
+DTSTART;TZID=Europe/Madrid:20261225T080000
+DTEND;TZID=Europe/Madrid:20261225T090000
+SUMMARY:Piscina (Hora tranquila #3)
+DESCRIPTION:Pol. San Andrés: un viernes típico hay unas 28 personas en es
+ ta hora (aforo 180). Es la 3ª hora más tranquila del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_2_1
 LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
