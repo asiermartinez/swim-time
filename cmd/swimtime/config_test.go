@@ -36,6 +36,8 @@ func TestParsePoolsErrors(t *testing.T) {
 		{"bad days", `[{"code":"1","slug":"a","name":"A","hours":{"fri-mon":"08:00-09:00"}}]`, "días no válidos"},
 		{"bad day name", `[{"code":"1","slug":"a","name":"A","hours":{"lunes":"08:00-09:00"}}]`, "días no válidos"},
 		{"bad geo", `[{"code":"1","slug":"a","name":"A","hours":{"mon":"08:00-09:00"},"geo":[42.8]}]`, "geo debe ser"},
+		{"bad closure date", `[{"code":"1","slug":"a","name":"A","hours":{"mon":"08:00-09:00"},"closure":{"from":"enero","reason":"obras","reason_en":"works"}}]`, "fecha de cierre"},
+		{"closure without reason", `[{"code":"1","slug":"a","name":"A","hours":{"mon":"08:00-09:00"},"closure":{"from":"2027-01-01","reason":"obras"}}]`, "sin motivo"},
 		{"bad span", `[{"code":"1","slug":"a","name":"A","hours":{"mon":"09:00-08:00"}}]`, "horario no válido"},
 		{"bad clock", `[{"code":"1","slug":"a","name":"A","hours":{"mon":"8h-9h"}}]`, "horario no válido"},
 	}

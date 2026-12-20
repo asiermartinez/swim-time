@@ -15,7 +15,6 @@ text.a{fill:var(--accent)}
 .c.q{stroke:var(--ink);stroke-width:2.25}
 .c.a{stroke:var(--accent);stroke-width:2.25}
 .h{fill:none;stroke:var(--mute);stroke-width:1;stroke-opacity:.2}
-.h.a{stroke:var(--accent)}
 </style>
 <defs>
 {{- range $i, $q := .Quiet}}
@@ -33,7 +32,7 @@ text.a{fill:var(--accent)}
 {{- end}}
 </g>
 {{- range $i, $q := .Quiet}}
-<path class="h{{if .Best}} a{{end}}" d="{{.Hatch}}" clip-path="url(#q{{$i}})"/>
+<path class="h" d="{{.Hatch}}" clip-path="url(#q{{$i}})"/>
 {{- end}}
 {{- range .Curves}}
 <path class="c" d="{{.}}"/>

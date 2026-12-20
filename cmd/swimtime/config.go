@@ -4,6 +4,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"os"
+	"path/filepath"
 	"strings"
 	"time"
 )
@@ -34,13 +35,19 @@ type Pool struct {
 	Note   string `json:"note,omitempty"`
 	NoteEN string `json:"note_en,omitempty"`
 
+	// Closure is set while the pool is closed, or about to close, for long.
+	Closure *Closure `json:"closure,omitempty"`
+
 	// week holds the opening spans per weekday, Monday first.
 	week [7][]span
+	// holidays are the dates with other hours, shared by every pool.
+	holidays map[string]*Holiday
 }
 
 // span is an opening interval in minutes since midnight, [open, close).
 type span struct{ open, close int }
 
+// loadPools reads the pools in path and the holidays next to it.
 func loadPools(path string) ([]*Pool, error) {
 	b, err := os.ReadFile(path)
 	if err != nil {
@@ -49,6 +56,13 @@ func loadPools(path string) ([]*Pool, error) {
 	pools, err := parsePools(b)
 	if err != nil {
 		return nil, fmt.Errorf("%s: %w", path, err)
+	}
+	holidays, err := loadHolidays(filepath.Join(filepath.Dir(path), holidaysFile))
+	if err != nil {
+		return nil, err
+	}
+	for _, p := range pools {
+		p.holidays = holidays
 	}
 	return pools, nil
 }
@@ -74,6 +88,11 @@ func parsePools(b []byte) ([]*Pool, error) {
 			return nil, fmt.Errorf("%s: aforo negativo", p.Slug)
 		case p.Geo != nil && len(p.Geo) != 2:
 			return nil, fmt.Errorf("%s: geo debe ser [latitud, longitud]", p.Slug)
+		}
+		if p.Closure != nil {
+			if err := p.Closure.parse(); err != nil {
+				return nil, fmt.Errorf("%s: %w", p.Slug, err)
+			}
 		}
 		codes[p.Code], slugs[p.Slug] = true, true
 		for days, hours := range p.Hours {
@@ -147,7 +166,7 @@ func minuteOfDay(t time.Time) int { return t.Hour()*60 + t.Minute() }
 // OpenAt reports whether the pool is open at local time t.
 func (p *Pool) OpenAt(t time.Time) bool {
 	m := minuteOfDay(t)
-	for _, s := range p.week[weekday(t)] {
+	for _, s := range p.spansOn(t) {
 		if s.open <= m && m < s.close {
 			return true
 		}
@@ -157,9 +176,13 @@ func (p *Pool) OpenAt(t time.Time) bool {
 
 // SlotOpen reports whether the 30-minute slot s of weekday d is fully within
 // opening hours.
-func (p *Pool) SlotOpen(d, s int) bool {
+func (p *Pool) SlotOpen(d, s int) bool { return slotWithin(p.week[d], s) }
+
+// slotWithin reports whether the 30-minute slot s is fully within one of the
+// spans.
+func slotWithin(spans []span, s int) bool {
 	start := s * slotMinutes
-	for _, sp := range p.week[d] {
+	for _, sp := range spans {
 		if sp.open <= start && start+slotMinutes <= sp.close {
 			return true
 		}

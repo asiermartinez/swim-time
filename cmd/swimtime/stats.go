@@ -1,7 +1,7 @@
 package main
 
 import (
-	"slices"
+	"math"
 	"sort"
 	"time"
 )
@@ -19,19 +19,19 @@ type Stats struct {
 	Overall float64 // median of every kept sample
 	Max     float64 // highest value of Med
 	DayMax  float64 // highest value of DayMed
-	// Quiet and DayQuiet are the quiet hours of each weekday and of the
-	// combined day: up to quietCount windows, quietest first.
-	Quiet    [7][]Window
-	DayQuiet []Window
+	// Quiet and DayQuiet are the quiet stretches of each weekday and of the
+	// combined day, the one with the quietest hour first.
+	Quiet    [7][]Stretch
+	DayQuiet []Stretch
 	Samples  int
+	// Closed is whether the pool's closure has begun. The stats are then
+	// empty: what was typical before no longer applies.
+	Closed bool
 }
 
-// Quiet hours are one-hour windows; the charts mark three per day, starting
-// at least two hours apart.
-const (
-	quietCount = 3
-	quietGap   = 4 // slots
-)
+// quietShare is the share of a day's hours that count as quiet. Hours start
+// every 30 minutes, so they overlap.
+const quietShare = 0.25
 
 // Window is a one-hour block (two consecutive slots) starting at Slot.
 type Window struct {
@@ -39,10 +39,25 @@ type Window struct {
 	Value float64 // mean of the two slots' medians
 }
 
+// Stretch is a run of quiet slots [Start, End), at least an hour long.
+type Stretch struct {
+	Start, End int
+	Value      float64 // mean of the slots' medians
+	Best       Window  // its quietest hour
+}
+
+// BestStandsOut reports whether the quietest hour reads as quieter than the
+// whole stretch. The mean of a short stretch can be below that of its quietest
+// hour. Values are rounded like %.0f does.
+func (q Stretch) BestStandsOut() bool {
+	return math.RoundToEven(q.Best.Value) < math.RoundToEven(q.Value)
+}
+
 func (s *Stats) HasData() bool { return s.Samples > 0 }
 
 // computeStats aggregates samples per pool. Days on which a pool reported
-// zero people all day are treated as closed and dropped.
+// zero people all day are treated as closed and dropped. Public holidays count
+// as Sundays.
 func computeStats(pools []*Pool, samples []Sample) []*Stats {
 	type dayKey struct {
 		pool string
@@ -72,9 +87,10 @@ func computeStats(pools []*Pool, samples []Sample) []*Stats {
 		if b == nil || allZero(day) {
 			continue
 		}
+		d, spans := p.DayOn(day[0].T), p.spansOn(day[0].T)
 		for _, s := range day {
-			d, slot := weekday(s.T), minuteOfDay(s.T)/slotMinutes
-			if !p.SlotOpen(d, slot) {
+			slot := minuteOfDay(s.T) / slotMinutes
+			if !slotWithin(spans, slot) {
 				continue
 			}
 			b.cells[d][slot] = append(b.cells[d][slot], s.Count)
@@ -112,44 +128,56 @@ func (st *Stats) derive() {
 		for s := range slotsPerDay {
 			st.Max = max(st.Max, st.Med[d][s])
 		}
-		st.Quiet[d] = quietWindows(&st.Med[d], &st.N[d], quietCount, quietGap)
+		st.Quiet[d] = quietStretches(&st.Med[d], &st.N[d])
 	}
 	for s := range slotsPerDay {
 		st.DayMax = max(st.DayMax, st.DayMed[s])
 	}
-	st.DayQuiet = quietWindows(&st.DayMed, &st.DayN, quietCount, quietGap)
+	st.DayQuiet = quietStretches(&st.DayMed, &st.DayN)
 }
 
-// quietWindows returns up to k one-hour windows with the lowest mean of
-// med, quietest first. Their starts are at least gap slots apart, so the
-// picks are different moments of the day rather than one long quiet stretch.
-// Ties go to the earliest window.
-func quietWindows(med *[slotsPerDay]float64, n *[slotsPerDay]int, k, gap int) []Window {
-	var cand []Window
+// quietStretches returns the quiet stretches of a day: every hour among the
+// quietest quietShare of its hours, with the ones that touch or overlap joined.
+// The stretch with the quietest hour goes first. Ties go to the earliest.
+func quietStretches(med *[slotsPerDay]float64, n *[slotsPerDay]int) []Stretch {
+	var hours []Window
 	for s := 0; s+1 < slotsPerDay; s++ {
-		if n[s] == 0 || n[s+1] == 0 {
+		if n[s] > 0 && n[s+1] > 0 {
+			hours = append(hours, Window{Slot: s, Value: (med[s] + med[s+1]) / 2})
+		}
+	}
+	if len(hours) == 0 {
+		return nil
+	}
+	values := make([]float64, len(hours))
+	for i, h := range hours {
+		values[i] = h.Value
+	}
+	sort.Float64s(values)
+	limit := values[int(float64(len(values))*quietShare)]
+
+	var out []Stretch
+	for _, h := range hours {
+		if h.Value > limit {
 			continue
 		}
-		cand = append(cand, Window{Slot: s, Value: (med[s] + med[s+1]) / 2})
-	}
-	sort.SliceStable(cand, func(i, j int) bool { return cand[i].Value < cand[j].Value })
-	var out []Window
-	for _, w := range cand {
-		if len(out) == k {
-			break
+		if last := len(out) - 1; last >= 0 && h.Slot <= out[last].End {
+			out[last].End = h.Slot + 2
+			if h.Value < out[last].Best.Value {
+				out[last].Best = h
+			}
+			continue
 		}
-		if !slices.ContainsFunc(out, func(o Window) bool { return abs(w.Slot-o.Slot) < gap }) {
-			out = append(out, w)
+		out = append(out, Stretch{Start: h.Slot, End: h.Slot + 2, Best: h})
+	}
+	for i := range out {
+		st := &out[i]
+		for s := st.Start; s < st.End; s++ {
+			st.Value += med[s] / float64(st.End-st.Start)
 		}
 	}
+	sort.SliceStable(out, func(i, j int) bool { return out[i].Best.Value < out[j].Best.Value })
 	return out
-}
-
-func abs(v int) int {
-	if v < 0 {
-		return -v
-	}
-	return v
 }
 
 func allZero(samples []Sample) bool {

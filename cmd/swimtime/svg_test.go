@@ -6,6 +6,7 @@ import (
 	"math"
 	"os"
 	"path/filepath"
+	"slices"
 	"strings"
 	"testing"
 )
@@ -31,7 +32,7 @@ func TestPlotX(t *testing.T) {
 // near compares chart coordinates, which go through float arithmetic.
 func near(a, b float64) bool { return math.Abs(a-b) < 1e-9 }
 
-// A quiet hour that ends at closing time keeps its full width.
+// A quiet stretch that ends at closing time keeps its full width.
 func TestBandAtClosing(t *testing.T) {
 	p := plot{left: 60, right: 780, lo: 12, hi: 43}
 	var med [slotsPerDay]float64
@@ -40,9 +41,49 @@ func TestBandAtClosing(t *testing.T) {
 		med[s], n[s] = 10, 3
 	}
 	var c chart
-	p.draw(&c, row{top: 0, height: 50, med: &med, n: &n, max: 10, quiet: []Window{{Slot: 41}}})
+	p.draw(&c, row{top: 0, height: 50, med: &med, n: &n, max: 10, quiet: []Stretch{{Start: 41, End: 43, Best: Window{Slot: 41}}}})
 	if len(c.Quiet) != 1 || !near(c.Quiet[0].W, 2*p.pitch()) || !near(c.Quiet[0].X+c.Quiet[0].W, 780) {
 		t.Errorf("got bands %+v, want one hour ending at the right edge", c.Quiet)
+	}
+}
+
+// The quietest hour is marked inside its stretch, with its number, and the labels of
+// neighbouring stretches don't touch.
+func TestDrawStretches(t *testing.T) {
+	p := plot{left: 44, right: chartW - axisW, lo: 12, hi: 43}
+	var med [slotsPerDay]float64
+	var n [slotsPerDay]int
+	for s := 12; s < 43; s++ {
+		med[s], n[s] = 10, 3
+	}
+	var c chart
+	p.draw(&c, row{height: 50, med: &med, n: &n, max: 10, quiet: []Stretch{
+		{Start: 28, End: 34, Value: 8, Best: Window{Slot: 30, Value: 5}},
+		{Start: 25, End: 27, Best: Window{Slot: 25}},
+	}})
+	want := []struct {
+		from, to int
+		best     bool
+	}{{28, 30, false}, {30, 32, true}, {32, 34, false}, {25, 27, false}}
+	if len(c.Quiet) != len(want) {
+		t.Fatalf("got %d bands, want %d", len(c.Quiet), len(want))
+	}
+	for i, w := range want {
+		if b := c.Quiet[i]; !near(b.X, p.x(w.from)) || !near(b.X+b.W, p.x(w.to)) || b.Best != w.best {
+			t.Errorf("band %d = %+v, want slots %d–%d", i, b, w.from, w.to)
+		}
+	}
+	if !slices.ContainsFunc(c.Labels, func(l label) bool { return l.Text == "~5" && l.Accent && near(l.X, p.x(31)) }) {
+		t.Error("the quietest hour lacks its number")
+	}
+	var xs []float64
+	for _, l := range c.Labels {
+		if strings.Contains(l.Text, "–") {
+			xs = append(xs, l.X)
+		}
+	}
+	if len(xs) != 2 || xs[1]-xs[0] < labelStep {
+		t.Errorf("time labels at %v, want two at least %v apart", xs, labelStep)
 	}
 }
 
@@ -118,8 +159,9 @@ func TestPoolChart(t *testing.T) {
 	if c.W != chartW || len(c.Curves) != 7 {
 		t.Errorf("got width %v and %d curves, want %v and 7", c.W, len(c.Curves), chartW)
 	}
-	if len(c.Quiet) != 7*quietCount {
-		t.Fatalf("got %d quiet bands, want %d", len(c.Quiet), 7*quietCount)
+	// Each day has one stretch, split into its quietest hour and the rest.
+	if len(c.Quiet) != 7*2 {
+		t.Fatalf("got %d quiet bands, want %d", len(c.Quiet), 7*2)
 	}
 	best := 0
 	for _, b := range c.Quiet {
@@ -130,10 +172,14 @@ func TestPoolChart(t *testing.T) {
 	if best != 7 {
 		t.Errorf("got %d best bands, want one per day", best)
 	}
-	// Occupancy grows through the day: the quietest hour is 08:00–09:00.
+	// Occupancy grows through the day. The limit is the 6th of the 23 hours,
+	// 10:30–11:30, so the stretch is 08:00–11:30.
 	p := plot{left: 44, right: chartW - axisW, lo: 12, hi: 43}
 	if b := c.Quiet[0]; !b.Best || !near(b.X, p.x(16)) || !near(b.W, p.x(18)-p.x(16)) {
 		t.Errorf("first band = %+v, want the 08:00 hour", b)
+	}
+	if b := c.Quiet[1]; b.Best || !near(b.X, p.x(18)) || !near(b.W, p.x(23)-p.x(18)) {
+		t.Errorf("second band = %+v, want 09:00–11:30", b)
 	}
 	var accent []string
 	for _, l := range c.Labels {
@@ -141,8 +187,8 @@ func TestPoolChart(t *testing.T) {
 			accent = append(accent, l.Text)
 		}
 	}
-	if len(accent) != 14 || accent[0] != "08:00" || accent[1] != "~16" {
-		t.Errorf("accented labels = %v, want time and count of each day's best hour", accent)
+	if len(accent) != 7 || accent[0] != "~16" {
+		t.Errorf("accented labels = %v, want only the count of each day's quietest hour", accent)
 	}
 
 	if c := poolChart(es, &Stats{Pool: pools[0]}, 12, 43); len(c.Curves)+len(c.Quiet) != 0 {

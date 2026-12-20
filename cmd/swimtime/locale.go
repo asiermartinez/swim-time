@@ -1,5 +1,10 @@
 package main
 
+import (
+	"fmt"
+	"time"
+)
+
 // locale holds what differs between the language versions of the report:
 // the prose lives in one README template per language, the rest here.
 type locale struct {
@@ -17,15 +22,44 @@ type locale struct {
 	NoData       string // summary header without data
 	NoDataWeeks  string // pool chart without data
 	NoDataRow    string // summary row without data
+	Closed       string // pool chart and summary row of a closed pool
+
+	Months     [12]string
+	DateFormat string // takes the day, the month and the year
 
 	// Calendar text.
 	WeekDays   [7]string
 	CalName    string // takes the pool name
 	CalDesc    string // takes the pool name
-	EventTitle string // takes the rank
+	EventTitle string // takes the time range
 	EventDesc  string // takes the pool name, the weekday and the people
-	EventAforo string // takes the capacity
-	EventRank  string // takes the rank
+	// EventHoliday replaces EventDesc on public holidays, which follow Sunday.
+	EventHoliday  string // takes the pool name, the weekday and the people
+	EventAforo    string // takes the capacity
+	EventBest     string // the quietest hour of a longer stretch; takes its time range and the people
+	EventQuietest string // added to the stretch with the quietest hour of the day
+	ClosureTitle  string // takes the reason
+	ClosureDesc   string // takes the pool name and the first closed day
+}
+
+// date writes the date of t, like "1 January 2027".
+func (l locale) date(t time.Time) string {
+	return fmt.Sprintf(l.DateFormat, t.Day(), l.Months[t.Month()-1], t.Year())
+}
+
+// reason returns the reason of a closure in the language of l.
+func (l locale) reason(c *Closure) string {
+	if l.Code == en.Code {
+		return c.ReasonEN
+	}
+	return c.Reason
+}
+
+func localeByCode(code string) locale {
+	if code == en.Code {
+		return en
+	}
+	return es
 }
 
 // locales lists every version `swimtime render` writes.
@@ -43,14 +77,22 @@ var en = locale{
 	NoData:         "No data",
 	NoDataWeeks:    "No data in recent weeks",
 	NoDataRow:      "no data",
+	Closed:         "closed",
 
-	WeekDays:   [7]string{"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"},
-	CalName:    "%s pool",
-	CalDesc:    "Quietest hours of %s, based on the typical occupancy of each day of the week.",
-	EventTitle: "Pool (Quiet hour #%d)",
-	EventDesc:  "%s: on a typical %s there are about %.0f people at this time",
-	EventAforo: " (capacity %d)",
-	EventRank:  ". It is the #%d quietest hour of the day.",
+	Months:     [12]string{"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"},
+	DateFormat: "%d %s %d",
+
+	WeekDays:      [7]string{"Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"},
+	CalName:       "%s pool",
+	CalDesc:       "Quietest hours of %s, based on the typical occupancy of each day of the week.",
+	EventTitle:    "Pool (Quiet %s)",
+	EventDesc:     "%s: on a typical %s there are about %.0f people",
+	EventHoliday:  "%s: public holiday. On a typical %s there are about %.0f people",
+	EventAforo:    " (capacity %d)",
+	EventBest:     " The quietest hour is %s, with about %.0f.",
+	EventQuietest: " It is the quietest time of the day.",
+	ClosureTitle:  "Pool closed for %s",
+	ClosureDesc:   "%s: closed from %s until further notice. This calendar will show quiet hours again when it reopens.",
 }
 
 var es = locale{
@@ -65,12 +107,20 @@ var es = locale{
 	NoData:         "Sin datos",
 	NoDataWeeks:    "Sin datos en las últimas semanas",
 	NoDataRow:      "sin datos",
+	Closed:         "cerrada",
 
-	WeekDays:   [7]string{"lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"},
-	CalName:    "Piscina %s",
-	CalDesc:    "Horas más tranquilas de %s, según la ocupación típica de cada día de la semana.",
-	EventTitle: "Piscina (Hora tranquila #%d)",
-	EventDesc:  "%s: un %s típico hay unas %.0f personas en esta hora",
-	EventAforo: " (aforo %d)",
-	EventRank:  ". Es la %dª hora más tranquila del día.",
+	Months:     [12]string{"enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"},
+	DateFormat: "%d de %s de %d",
+
+	WeekDays:      [7]string{"lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"},
+	CalName:       "Piscina %s",
+	CalDesc:       "Horas más tranquilas de %s, según la ocupación típica de cada día de la semana.",
+	EventTitle:    "Piscina (Tranquila %s)",
+	EventDesc:     "%s: un %s típico hay unas %.0f personas",
+	EventHoliday:  "%s: festivo. Un %s típico hay unas %.0f personas",
+	EventAforo:    " (aforo %d)",
+	EventBest:     " La hora más tranquila es %s, con unas %.0f.",
+	EventQuietest: " Es el momento más tranquilo del día.",
+	ClosureTitle:  "Piscina cerrada por %s",
+	ClosureDesc:   "%s: cerrada desde el %s hasta nuevo aviso. Este calendario volverá a mostrar horas tranquilas cuando reabra.",
 }

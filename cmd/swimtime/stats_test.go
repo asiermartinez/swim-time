@@ -73,13 +73,14 @@ func TestComputeStats(t *testing.T) {
 	}
 
 	// The only full hour with data is Monday 10:00–11:00.
-	if want := []Window{{Slot: 20, Value: 12}}; !slices.Equal(big.Quiet[0], want) {
+	only := []Stretch{{Start: 20, End: 22, Value: 12, Best: Window{Slot: 20, Value: 12}}}
+	if want := only; !slices.Equal(big.Quiet[0], want) {
 		t.Errorf("Quiet[Mon] = %+v, want %+v", big.Quiet[0], want)
 	}
 	if len(big.Quiet[1]) != 0 {
 		t.Errorf("Quiet[Tue] = %+v, want none", big.Quiet[1])
 	}
-	if want := []Window{{Slot: 20, Value: 12}}; !slices.Equal(big.DayQuiet, want) {
+	if want := only; !slices.Equal(big.DayQuiet, want) {
 		t.Errorf("DayQuiet = %+v, want %+v", big.DayQuiet, want)
 	}
 	if big.DayMax != 20 {
@@ -87,58 +88,62 @@ func TestComputeStats(t *testing.T) {
 	}
 }
 
-func TestQuietWindows(t *testing.T) {
+func TestQuietStretches(t *testing.T) {
 	var med [slotsPerDay]float64
 	var n [slotsPerDay]int
-	for s := 16; s < 42; s++ { // 08:00–21:00, busier every slot
-		med[s], n[s] = float64(s), 1
+	for s := 16; s < 43; s++ { // 08:00–21:30
+		med[s], n[s] = 50, 1
 	}
-	med[30], med[31] = 1, 1 // 15:00–16:00 is the quietest
-
-	got := quietWindows(&med, &n, 3, 4)
-	want := []Window{{Slot: 30, Value: 1}, {Slot: 16, Value: 16.5}, {Slot: 20, Value: 20.5}}
+	// 26 hours start in the day, so the limit is the 7th quietest. Five are
+	// in 14:00–17:00 and two in 09:00–10:30.
+	for s, v := range map[int]float64{28: 10, 29: 10, 30: 4, 31: 6, 32: 10, 33: 10, 18: 20, 19: 20, 20: 20} {
+		med[s] = v
+	}
+	got := quietStretches(&med, &n)
+	want := []Stretch{
+		{Start: 28, End: 34, Value: 50.0 / 6, Best: Window{Slot: 30, Value: 5}},
+		{Start: 18, End: 21, Value: 20, Best: Window{Slot: 18, Value: 20}},
+	}
 	if len(got) != len(want) {
 		t.Fatalf("got %+v, want %+v", got, want)
 	}
-	for i := range want {
-		if got[i] != want[i] {
-			t.Errorf("window %d = %+v, want %+v (quietest first, starts 2 h apart)", i, got[i], want[i])
+	for i, w := range want {
+		g := got[i]
+		if g.Start != w.Start || g.End != w.End || g.Best != w.Best || !near(g.Value, w.Value) {
+			t.Errorf("stretch %d = %+v, want %+v (quietest first)", i, g, w)
 		}
-	}
-
-	// 14:30–15:30 averages 15, quieter than 08:00, but it starts less than
-	// two hours from the quietest window, so it is skipped.
-	for _, w := range got[1:] {
-		if abs(w.Slot-30) < 4 {
-			t.Errorf("window at slot %d is too close to the quietest one", w.Slot)
-		}
-	}
-	if got := quietWindows(&med, &n, 1, 0); len(got) != 1 || got[0].Slot != 30 {
-		t.Errorf("k=1: got %+v", got)
 	}
 }
 
-func TestQuietWindowsEdgeCases(t *testing.T) {
+func TestQuietStretchesEdgeCases(t *testing.T) {
 	var med [slotsPerDay]float64
 	var n [slotsPerDay]int
 	set := func(slot int, v float64) { med[slot], n[slot] = v, 1 }
 
-	if got := quietWindows(&med, &n, 3, 4); len(got) != 0 {
-		t.Errorf("no data should give no windows, got %+v", got)
+	if got := quietStretches(&med, &n); len(got) != 0 {
+		t.Errorf("no data should give no stretches, got %+v", got)
 	}
 
 	set(16, 5) // 08:00, alone: not a full hour
+	if got := quietStretches(&med, &n); len(got) != 0 {
+		t.Errorf("half an hour should give no stretches, got %+v", got)
+	}
+
 	set(20, 9)
 	set(21, 1) // 10:00–11:00 averages 5
 	set(30, 4)
 	set(31, 6) // 15:00–16:00 also averages 5, later
-	if got := quietWindows(&med, &n, 1, 0); len(got) != 1 || got[0] != (Window{Slot: 20, Value: 5}) {
-		t.Errorf("got %+v; want slot 20 (the earliest tie) with 5", got)
+	got := quietStretches(&med, &n)
+	if len(got) != 2 || got[0].Start != 20 || got[1].Start != 30 {
+		t.Errorf("got %+v; want both ties, the earliest first", got)
 	}
 
-	set(35, 0)
-	set(37, 0) // 17:30 and 18:30 are not consecutive
-	if got := quietWindows(&med, &n, 1, 0); got[0].Slot != 20 {
-		t.Errorf("windows must not bridge a gap, got slot %d", got[0].Slot)
+	set(17, 5) // 08:00–09:00 is now an hour too, next to a gap
+	for _, q := range quietStretches(&med, &n) {
+		for s := q.Start; s < q.End; s++ {
+			if n[s] == 0 {
+				t.Errorf("stretch %+v covers slot %d, which has no data", q, s)
+			}
+		}
 	}
 }

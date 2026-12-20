@@ -84,6 +84,11 @@ func windowStart(now time.Time) time.Time {
 
 func buildReport(pools []*Pool, samples []Sample, now time.Time) report {
 	stats := computeStats(pools, samples)
+	for i, st := range stats {
+		if st.Pool.ClosedOn(now) {
+			stats[i] = &Stats{Pool: st.Pool, Closed: true}
+		}
+	}
 	sort.SliceStable(stats, func(i, j int) bool {
 		a, b := stats[i], stats[j]
 		if a.HasData() != b.HasData() {
@@ -139,6 +144,9 @@ func clock(slot int) string {
 	m := slot * slotMinutes
 	return fmt.Sprintf("%02d:%02d", m/60, m%60)
 }
+
+// clockRange writes the time from slot a to slot b, like "13:30–17:00".
+func clockRange(a, b int) string { return clock(a) + "–" + clock(b) }
 
 func startOfDay(t time.Time) time.Time {
 	y, m, d := t.Date()

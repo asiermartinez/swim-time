@@ -6,7 +6,7 @@ import (
 	"testing"
 )
 
-// calendarStats returns stats for the "small" pool with two quiet windows on
+// calendarStats returns stats for the "small" pool with two quiet stretches on
 // Mondays and one on Sundays.
 func calendarStats(t *testing.T) *Stats {
 	t.Helper()
@@ -14,8 +14,11 @@ func calendarStats(t *testing.T) *Stats {
 	p.Address = "Calle Falsa, 1, 01001 Vitoria-Gasteiz"
 	p.Geo = []float64{42.85, -2.67}
 	st := &Stats{Pool: p}
-	st.Quiet[0] = []Window{{Slot: 20, Value: 3.4}, {Slot: 30, Value: 7}}
-	st.Quiet[6] = []Window{{Slot: 20, Value: 5}}
+	st.Quiet[0] = []Stretch{
+		{Start: 20, End: 22, Value: 3.4, Best: Window{Slot: 20, Value: 3.4}},
+		{Start: 27, End: 34, Value: 7, Best: Window{Slot: 30, Value: 5}},
+	}
+	st.Quiet[6] = []Stretch{{Start: 20, End: 22, Value: 5, Best: Window{Slot: 20, Value: 5}}}
 	return st
 }
 
@@ -44,9 +47,12 @@ func TestBuildCalendarEvents(t *testing.T) {
 	for _, frag := range []string{
 		"DTSTART;TZID=Europe/Madrid:20260921T100000\r\n",
 		"DTEND;TZID=Europe/Madrid:20260921T110000\r\n",
-		"SUMMARY:Piscina (Hora tranquila #1)\r\n",
-		"SUMMARY:Piscina (Hora tranquila #2)\r\n",
-		"Pequeña: un lunes típico hay unas 3 personas en esta hora (aforo 100)",
+		"SUMMARY:Piscina (Tranquila 10:00–11:00)\r\n",
+		"DTSTART;TZID=Europe/Madrid:20260921T133000\r\n",
+		"DTEND;TZID=Europe/Madrid:20260921T170000\r\n",
+		"SUMMARY:Piscina (Tranquila 13:30–17:00)\r\n",
+		"Pequeña: un lunes típico hay unas 3 personas (aforo 100). Es el momento más tranquilo del día.\r\n",
+		"hay unas 7 personas (aforo 100). La hora más tranquila es 15:00–16:00\\, con unas 5.\r\n",
 		`LOCATION:Pequeña\nCalle Falsa\, 1\, 01001 Vitoria-Gasteiz` + "\r\n",
 		"X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED\r\n",
 		"STATUS:TENTATIVE\r\n",
@@ -73,12 +79,23 @@ func TestBuildCalendarEnglish(t *testing.T) {
 	for _, frag := range []string{
 		"PRODID:-//swim-time//swimtime//EN\r\n",
 		"X-WR-CALNAME:Pequeña pool\r\n",
-		"SUMMARY:Pool (Quiet hour #2)\r\n",
-		"on a typical Monday there are about 3 people at this time (capacity 100). It is the #1 quietest hour of the day.",
+		"SUMMARY:Pool (Quiet 13:30–17:00)\r\n",
+		"on a typical Monday there are about 3 people (capacity 100). It is the quietest time of the day.",
+		"about 7 people (capacity 100). The quietest hour is 15:00–16:00\\, with about 5.",
 	} {
 		if !strings.Contains(s, frag) {
 			t.Errorf("feed lacks %q", frag)
 		}
+	}
+}
+
+// The quietest hour is left out when it wouldn't read as quieter.
+func TestBuildCalendarBestHour(t *testing.T) {
+	st := calendarStats(t)
+	st.Quiet[0] = []Stretch{{Start: 21, End: 24, Value: 17.7, Best: Window{Slot: 21, Value: 19}}}
+	s := strings.ReplaceAll(string(buildCalendar(en, st, nil, at(2026, 9, 21, 22, 0))), "\r\n ", "")
+	if !strings.Contains(s, "about 18 people") || strings.Contains(s, "The quietest hour is") {
+		t.Error("feed should only give the typical occupancy of the stretch")
 	}
 }
 
@@ -95,10 +112,10 @@ func TestBuildCalendarKeepsPast(t *testing.T) {
 	first := buildCalendar(es, st, nil, at(2026, 9, 21, 22, 0))
 
 	// Later data moves Monday's windows. Past Mondays keep the old ones.
-	st.Quiet[0] = []Window{{Slot: 24, Value: 2}}
+	st.Quiet[0] = []Stretch{{Start: 24, End: 26, Value: 2, Best: Window{Slot: 24, Value: 2}}}
 	later := buildCalendar(es, st, first, at(2026, 9, 22, 22, 0)) // Tuesday
 	s := string(later)
-	if !strings.Contains(s, "DTSTART;TZID=Europe/Madrid:20260921T150000\r\n") {
+	if !strings.Contains(s, "DTSTART;TZID=Europe/Madrid:20260921T133000\r\n") {
 		t.Error("past event from the previous feed was dropped")
 	}
 	if !strings.Contains(s, "DTSTART;TZID=Europe/Madrid:20260928T120000\r\n") {

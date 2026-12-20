@@ -4,7 +4,7 @@
 
 [EN](../en/README.md) | **ES** · [Volver a las gráficas](../../es/README.md)
 
-Suscríbete a una piscina para ver en tu calendario sus horas tranquilas de la próxima semana, actualizadas a diario. Copia su enlace y añádelo como suscripción: en Calendario de Apple, *Archivo → Nueva suscripción a calendario*; en Google Calendar, *Otros calendarios → Desde URL*.
+Suscríbete a una piscina para ver en tu calendario sus horas tranquilas de la próxima semana, actualizadas a diario. Copia su enlace y añádelo como suscripción: en Calendario de Apple, *Archivo → Nueva suscripción a calendario*; en Google Calendar, *Otros calendarios → Desde URL*. Los festivos siguen el horario y la ocupación de un domingo, y no hay horas tranquilas mientras las piscinas están cerradas.
 
 | Piscina | Enlace |
 |---|---|

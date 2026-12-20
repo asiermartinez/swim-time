@@ -145,9 +145,9 @@ func TestWriteReport(t *testing.T) {
 	if svg, err := os.ReadFile(filepath.Join(charts, "a-b.svg")); err != nil {
 		t.Fatal(err)
 	} else {
-		// Occupancy grows through the day, so the quiet hours are the first
-		// three that start two hours apart.
-		for _, want := range []string{">08:00<", ">~8<", ">10:00<", ">~10<", ">12:00<", ">~12<"} {
+		// Occupancy grows through the day, so the quiet stretch is its
+		// start: 6 of the 24 hours set the limit.
+		for _, want := range []string{">08:00–12:00<", ">~10<"} {
 			if !strings.Contains(string(svg), want) {
 				t.Errorf("chart is missing the quiet-hour label %q", want)
 			}

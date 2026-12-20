@@ -2,6 +2,7 @@ package main
 
 import (
 	"bytes"
+	"cmp"
 	"fmt"
 	"os"
 	"path/filepath"
@@ -87,9 +88,12 @@ func buildCalendar(l locale, st *Stats, prev []byte, now time.Time) []byte {
 	stamp := now.UTC().Format("20060102T150405Z")
 	for i := range calendarAhead {
 		day := today.AddDate(0, 0, i)
-		for rank, win := range st.Quiet[weekday(day)] {
-			w.event(l, p, day, rank, win, quietUID(p, day, rank), stamp)
+		for rank, q := range st.QuietOn(day) {
+			w.event(l, p, day, rank, q, quietUID(p, day, rank), stamp)
 		}
+	}
+	if p.Closure != nil {
+		w.closure(l, p, stamp)
 	}
 	w.line("END:VCALENDAR")
 	return w.buf.Bytes()
@@ -101,25 +105,35 @@ func (w *icsWriter) timezone() {
 	}
 }
 
-// quietUID identifies the rank-th quiet hour of day.
+// quietUID identifies the rank-th quiet stretch of day.
 func quietUID(p *Pool, day time.Time, rank int) string {
 	return fmt.Sprintf("%s-%s-%d@swim-time", p.Slug, day.Format("20060102"), rank+1)
 }
 
-// event writes the rank-th quiet hour win of day, quietest first.
-func (w *icsWriter) event(l locale, p *Pool, day time.Time, rank int, win Window, uid, stamp string) {
+// event writes the rank-th quiet stretch q of day, quietest first.
+func (w *icsWriter) event(l locale, p *Pool, day time.Time, rank int, q Stretch, uid, stamp string) {
 	// Built from the clock time, not by adding to midnight, so DST changes
 	// don't shift it.
-	m := win.Slot * slotMinutes
-	start := time.Date(day.Year(), day.Month(), day.Day(), m/60, m%60, 0, 0, loc)
-	end := start.Add(2 * slotMinutes * time.Minute)
-	d := weekday(day)
-	summary := fmt.Sprintf(l.EventTitle, rank+1)
-	desc := fmt.Sprintf(l.EventDesc, p.Name, l.WeekDays[d], win.Value)
+	at := func(slot int) time.Time {
+		return time.Date(day.Year(), day.Month(), day.Day(), 0, slot*slotMinutes, 0, 0, loc)
+	}
+	start, end := at(q.Start), at(q.End)
+	d, format := p.DayOn(day), l.EventDesc
+	if d != weekday(day) {
+		format = l.EventHoliday
+	}
+	summary := fmt.Sprintf(l.EventTitle, clockRange(q.Start, q.End))
+	desc := fmt.Sprintf(format, p.Name, l.WeekDays[d], q.Value)
 	if p.Capacity > 0 {
 		desc += fmt.Sprintf(l.EventAforo, p.Capacity)
 	}
-	desc += fmt.Sprintf(l.EventRank, rank+1)
+	desc += "."
+	if q.BestStandsOut() {
+		desc += fmt.Sprintf(l.EventBest, clockRange(q.Best.Slot, q.Best.Slot+2), q.Best.Value)
+	}
+	if rank == 0 {
+		desc += l.EventQuietest
+	}
 
 	w.line("BEGIN:VEVENT")
 	w.line("UID:" + uid)
@@ -136,6 +150,25 @@ func (w *icsWriter) event(l locale, p *Pool, day time.Time, rank int, win Window
 	// the one you'll swim into your own calendar to get travel time and
 	// alerts there.
 	w.line("STATUS:TENTATIVE")
+	w.line("TRANSP:TRANSPARENT")
+	w.line("END:VEVENT")
+}
+
+// closure writes an all-day event on the first closed day, so subscribers know
+// why the quiet hours stop. It is written as long as the closure is in
+// pools.json, however long ago it began.
+func (w *icsWriter) closure(l locale, p *Pool, stamp string) {
+	c := p.Closure
+	w.line("BEGIN:VEVENT")
+	w.line(fmt.Sprintf("UID:%s-closed-%s@swim-time", p.Slug, c.from.Format("20060102")))
+	w.line("DTSTAMP:" + stamp)
+	w.line("DTSTART;VALUE=DATE:" + c.from.Format("20060102"))
+	w.line("DTEND;VALUE=DATE:" + c.from.AddDate(0, 0, 1).Format("20060102"))
+	w.prop("SUMMARY", fmt.Sprintf(l.ClosureTitle, l.reason(c)))
+	w.prop("DESCRIPTION", fmt.Sprintf(l.ClosureDesc, p.Name, l.date(c.from)))
+	if url := cmp.Or(c.URL, p.URL); url != "" {
+		w.line("URL:" + url)
+	}
 	w.line("TRANSP:TRANSPARENT")
 	w.line("END:VEVENT")
 }

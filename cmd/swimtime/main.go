@@ -12,10 +12,11 @@ import (
 )
 
 const (
-	poolsFile   = "pools.json"
-	dataDir     = "data"
-	chartsDir   = "charts"
-	windowWeeks = 8
+	poolsFile    = "pools.json"
+	holidaysFile = "holidays.json" // next to poolsFile
+	dataDir      = "data"
+	chartsDir    = "charts"
+	windowWeeks  = 8
 )
 
 var loc = mustLoadLocation("Europe/Madrid")

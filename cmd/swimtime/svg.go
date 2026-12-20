@@ -6,25 +6,27 @@ import (
 	"fmt"
 	"html"
 	"math"
+	"slices"
 	"strings"
 	"text/template"
 )
 
 // Every chart uses the full width GitHub gives a README image. Each row is a
-// typical-day curve with a shaded attendance strip under it and the start
-// time and occupancy of its quiet hours below that.
+// typical-day curve with a shaded attendance strip under it and the times and
+// occupancy of its quiet stretches below that.
 const (
 	chartW    = 838.0
 	axisW     = 48.0 // right margin for the y-axis ticks and labels, e.g. "- 400"
 	headerH   = 64.0 // legend and hour labels
-	bandPad   = 6.0  // quiet-hour bands reach this far above the plot
+	bandPad   = 6.0  // quiet bands reach this far above the plot
 	stripGap  = 3.0  // between the baseline and the attendance strip
 	stripH    = 6.0
-	rowBelow  = 48.0 // strip and quiet-hour labels under the baseline
+	rowBelow  = 48.0 // strip and quiet labels under the baseline
 	minHeat   = 0.06 // strip opacity of an empty slot, so it stays visible
 	swatches  = 5    // legend steps of the attendance strip
 	swatchW   = 14.0
-	hatchStep = 6.0 // px between quiet-hour hatch lines, along x
+	hatchStep = 6.0  // px between hatch lines, along x
+	labelStep = 80.0 // least distance between the centres of two time ranges
 	emptyW    = 480.0
 )
 
@@ -63,14 +65,14 @@ type line struct{ X1, Y1, X2, Y2 float64 }
 // rect is a heat cell; Opacity scales the ink colour with attendance.
 type rect struct{ X, Y, W, H, Opacity float64 }
 
-// band is a quiet hour: a hatched column with the curve drawn over it in a
-// stronger stroke. Hatch and Curve overflow the column; the template clips
-// both to it.
+// band is a quiet stretch, or the part of it before, in or after the quietest
+// hour: a hatched column with the curve drawn over it in a stronger stroke.
+// Hatch and Curve overflow the column; the template clips both to it.
 type band struct {
 	X, Y, W, H float64
 	Hatch      string
 	Curve      string
-	Best       bool // quietest hour of the row, drawn in the accent colour
+	Best       bool // quietest hour of the row, with its curve in the accent colour
 }
 
 type label struct {
@@ -79,7 +81,7 @@ type label struct {
 	Anchor string // start, middle or end
 	Muted  bool
 	Off    bool // name of a pool without data
-	Accent bool // quietest hour of the row
+	Accent bool // number of the quietest hour of the row
 }
 
 var svgTmpl = template.Must(template.New("chart.svg.tmpl").Funcs(template.FuncMap{
@@ -115,8 +117,8 @@ type row struct {
 	top, height float64
 	med         *[slotsPerDay]float64
 	n           *[slotsPerDay]int
-	max         float64  // occupancy at the top of the plot
-	quiet       []Window // quietest first
+	max         float64   // occupancy at the top of the plot
+	quiet       []Stretch // quietest first
 }
 
 func (r row) baseline() float64 { return r.top + r.height }
@@ -154,7 +156,7 @@ func (p plot) hourLabels(y float64) []label {
 	return out
 }
 
-// draw adds the grid, axis, strip, curve and quiet hours of r.
+// draw adds the grid, axis, strip, curve and quiet stretches of r.
 func (p plot) draw(c *chart, r row) {
 	perHour := 60 / slotMinutes
 	for s := p.lo; s <= p.hi; s++ {
@@ -187,22 +189,45 @@ func (p plot) draw(c *chart, r row) {
 		pts = append(pts, point{p.x(last + 1), r.y(r.med[last])})
 		path := smoothPath(pts)
 		c.Curves = append(c.Curves, path)
-		for i, w := range r.quiet {
-			if w.Slot < seg[0] || w.Slot > seg[len(seg)-1] {
-				continue
+		add := func(from, to int, best bool) {
+			if from >= to {
+				return
 			}
-			b := band{X: p.x(w.Slot), Y: r.top - bandPad, W: 2 * p.pitch(), H: r.height + bandPad, Curve: path, Best: i == 0}
+			b := band{X: p.x(from), Y: r.top - bandPad, W: p.x(to) - p.x(from), H: r.height + bandPad, Curve: path, Best: best}
 			b.Hatch = hatch(b.X, b.Y, b.W, b.H)
 			c.Quiet = append(c.Quiet, b)
 		}
+		for i, q := range r.quiet {
+			if q.Start < first || q.Start > last {
+				continue
+			}
+			if i > 0 {
+				add(q.Start, q.End, false)
+				continue
+			}
+			best := q.Best.Slot
+			add(q.Start, best, false)
+			add(best, best+2, true)
+			add(best+2, q.End, false)
+		}
 	}
-	for i, w := range r.quiet {
-		x := p.x(w.Slot + 1)
+	// Labels go from left to right, so one too close to the last can move.
+	quiet := slices.Clone(r.quiet)
+	slices.SortFunc(quiet, func(a, b Stretch) int { return a.Start - b.Start })
+	prev := math.Inf(-1)
+	for _, q := range quiet {
+		x := max((p.x(q.Start)+p.x(q.End))/2, prev+labelStep)
+		prev = x
 		y := r.baseline() + stripGap + stripH
 		c.Labels = append(c.Labels,
-			label{X: x, Y: y + 15, Text: clock(w.Slot), Anchor: "middle", Muted: i != 0, Accent: i == 0},
-			label{X: x, Y: y + 28, Text: fmt.Sprintf("~%.0f", w.Value), Anchor: "middle", Muted: i != 0, Accent: i == 0},
+			label{X: x, Y: y + 15, Text: clockRange(q.Start, q.End), Anchor: "middle", Muted: true},
+			label{X: x, Y: y + 28, Text: fmt.Sprintf("~%.0f", q.Value), Anchor: "middle", Muted: true},
 		)
+		if h := q.Best.Slot; q == r.quiet[0] && q.BestStandsOut() {
+			// Just above the accented part of the curve.
+			top := r.y(max(r.med[h], r.med[h+1]))
+			c.Labels = append(c.Labels, label{X: p.x(h + 1), Y: top - 8, Text: fmt.Sprintf("~%.0f", q.Best.Value), Anchor: "middle", Accent: true})
+		}
 	}
 }
 
@@ -326,6 +351,9 @@ func poolChart(l locale, st *Stats, lo, hi int) chart {
 		plotH = 44.0
 	)
 	title := fmt.Sprintf(l.Title, st.Pool.Name)
+	if st.Closed {
+		return emptyChart(title, l.Closed)
+	}
 	if !st.HasData() {
 		return emptyChart(title, l.NoDataWeeks)
 	}
@@ -372,7 +400,11 @@ func summaryRow(l locale, st *Stats, lo, hi int) chart {
 	r := row{top: summaryNameH + 2*bandPad, height: summaryPlotH, med: &st.DayMed, n: &st.DayN, max: st.DayMax, quiet: st.DayQuiet}
 	c.Labels = append(c.Labels, label{X: summaryLeft, Y: r.top - bandPad - 8, Text: st.Pool.Name, Anchor: "start", Off: !st.HasData()})
 	if !st.HasData() {
-		c.Labels = append(c.Labels, label{X: summaryLeft, Y: r.baseline(), Text: l.NoDataRow, Anchor: "start", Muted: true})
+		msg := l.NoDataRow
+		if st.Closed {
+			msg = l.Closed
+		}
+		c.Labels = append(c.Labels, label{X: summaryLeft, Y: r.baseline(), Text: msg, Anchor: "start", Muted: true})
 		return c
 	}
 	p.draw(&c, r)

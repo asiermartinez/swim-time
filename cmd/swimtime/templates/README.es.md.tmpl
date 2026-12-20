@@ -4,9 +4,9 @@
 
 [EN](../README.md) | **ES**
 
-Ocupación típica de las piscinas municipales cubiertas por día de la semana y franja de 30 minutos, calculada a partir de la ocupación en tiempo real que publica el Ayuntamiento. Las horas tranquilas también están disponibles como [calendarios](../calendar/es/README.md).
+Ocupación típica de las piscinas municipales cubiertas por día de la semana y franja de 30 minutos, calculada a partir de la ocupación en tiempo real que publica el Ayuntamiento. Los ratos tranquilos también están disponibles como [calendarios](../calendar/es/README.md).
 
-Cada fila es un día típico: la línea muestra la ocupación de cada franja y la tira de debajo la sombrea de vacía (clara) a llena (oscura), con la escala a la derecha. Las columnas rayadas marcan las tres horas más tranquilas del día, separadas al menos dos horas entre sí, con la hora de inicio y el número típico de personas debajo; la más tranquila va en rojo. En el resumen, cada fila es una piscina con todos los días juntos y su propia escala; pulsa una fila para ir a su gráfica.
+Cada fila es un día típico: la línea muestra la ocupación de cada franja y la tira de debajo la sombrea de vacía (clara) a llena (oscura), con la escala a la derecha. Los festivos cuentan como domingos. Las columnas rayadas marcan los ratos tranquilos del día, que son el 25 % de sus horas con menos gente, con el horario y el número típico de personas debajo; la curva va en rojo en la hora más tranquila, con su propio número encima. En el resumen, cada fila es una piscina con todos los días juntos y su propia escala; pulsa una fila para ir a su gráfica.
 {{- if .Partial}}
 
 > [!NOTE]
@@ -26,9 +26,16 @@ Cada fila es un día típico: la línea muestra la ocupación de cada franja y l
 ## {{.Pool.Name}}
 
 ![Ocupación típica de {{.Pool.Name}}](../charts/es/{{.Pool.Slug}}.svg)
-{{- if not .HasData}}
+{{- if .Closed}}
+
+Cerrada por {{.Pool.Closure.Reason}} desde el {{.Pool.Closure.Date "es"}}, hasta nuevo aviso.
+{{- else if not .HasData}}
 
 Sin datos {{if $.Partial}}desde que empezó el muestreo{{else}}en las últimas {{$.Weeks}} semanas{{end}}: puede que esté cerrada.
+{{- end}}
+{{- if and .Pool.Closure (not .Closed)}}
+
+Cierra por {{.Pool.Closure.Reason}} el {{.Pool.Closure.Date "es"}}, hasta nuevo aviso.
 {{- end}}
 {{- with .Pool.Note}}
 

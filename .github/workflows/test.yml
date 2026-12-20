@@ -8,12 +8,14 @@ on:
       - "cmd/**"
       - "go.mod"
       - "pools.json"
+      - "holidays.json"
       - ".github/workflows/test.yml"
   pull_request:
     paths:
       - "cmd/**"
       - "go.mod"
       - "pools.json"
+      - "holidays.json"
       - ".github/workflows/test.yml"
 
 permissions:

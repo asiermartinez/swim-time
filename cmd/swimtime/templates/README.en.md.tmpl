@@ -4,9 +4,9 @@
 
 **EN** | [ES](es/README.md)
 
-Typical occupancy of the indoor municipal pools by day of the week and 30-minute slot, calculated from the real-time occupancy published by the City Council. The quiet hours are also available as [calendars](calendar/en/README.md).
+Typical occupancy of the indoor municipal pools by day of the week and 30-minute slot, calculated from the real-time occupancy published by the City Council. The quiet times are also available as [calendars](calendar/en/README.md).
 
-Each row is a typical day: the line shows the occupancy of each slot and the strip below shades it from empty (light) to full (dark), with the scale on the right. The hatched columns mark the three quietest hours of the day, at least two hours apart, with the start time and the typical number of people below; the quietest is in red. In the summary, each row is a pool with all days combined and its own scale; click a row to go to its chart.
+Each row is a typical day: the line shows the occupancy of each slot and the strip below shades it from empty (light) to full (dark), with the scale on the right. Public holidays count as Sundays. The hatched columns mark the quiet times of the day, which are the quietest 25% of its hours, with the times and the typical number of people below; the curve is red at the quietest hour, with its own number above. In the summary, each row is a pool with all days combined and its own scale; click a row to go to its chart.
 {{- if .Partial}}
 
 > [!NOTE]
@@ -26,9 +26,16 @@ Each row is a typical day: the line shows the occupancy of each slot and the str
 ## {{.Pool.Name}}
 
 ![Typical occupancy of {{.Pool.Name}}](charts/en/{{.Pool.Slug}}.svg)
-{{- if not .HasData}}
+{{- if .Closed}}
+
+Closed for {{.Pool.Closure.ReasonEN}} since {{.Pool.Closure.Date "en"}}, until further notice.
+{{- else if not .HasData}}
 
 No data {{if $.Partial}}since sampling began{{else}}in the last {{$.Weeks}} weeks{{end}}: it may be closed.
+{{- end}}
+{{- if and .Pool.Closure (not .Closed)}}
+
+Closes for {{.Pool.Closure.ReasonEN}} on {{.Pool.Closure.Date "en"}}, until further notice.
 {{- end}}
 {{- with or .Pool.NoteEN .Pool.Note}}
 

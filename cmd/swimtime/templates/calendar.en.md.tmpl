@@ -4,7 +4,7 @@
 
 **EN** | [ES](../es/README.md) · [Back to the charts](../../README.md)
 
-Subscribe to a pool to see its quiet hours for the coming week in your calendar, updated daily. Copy its link and add it as a subscription: in Apple Calendar, *File → New Calendar Subscription*; in Google Calendar, *Other calendars → From URL*.
+Subscribe to a pool to see its quiet hours for the coming week in your calendar, updated daily. Copy its link and add it as a subscription: in Apple Calendar, *File → New Calendar Subscription*; in Google Calendar, *Other calendars → From URL*. Public holidays follow the hours and occupancy of a Sunday, and there are no quiet hours while the pools are closed.
 
 | Pool | Link |
 |---|---|
