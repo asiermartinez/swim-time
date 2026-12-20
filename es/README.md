@@ -4,9 +4,9 @@
 
 [EN](../README.md) | **ES**
 
-Ocupación típica de las piscinas municipales cubiertas por día de la semana y franja de 30 minutos, calculada a partir de la ocupación en tiempo real que publica el Ayuntamiento. Las horas tranquilas también están disponibles como [calendarios](../calendar/es/README.md).
+Ocupación típica de las piscinas municipales cubiertas por día de la semana y franja de 30 minutos, calculada a partir de la ocupación en tiempo real que publica el Ayuntamiento. Los ratos tranquilos también están disponibles como [calendarios](../calendar/es/README.md).
 
-Cada fila es un día típico: la línea muestra la ocupación de cada franja y la tira de debajo la sombrea de vacía (clara) a llena (oscura), con la escala a la derecha. Las columnas rayadas marcan las tres horas más tranquilas del día, separadas al menos dos horas entre sí, con la hora de inicio y el número típico de personas debajo; la más tranquila va en rojo. En el resumen, cada fila es una piscina con todos los días juntos y su propia escala; pulsa una fila para ir a su gráfica.
+Cada fila es un día típico: la línea muestra la ocupación de cada franja y la tira de debajo la sombrea de vacía (clara) a llena (oscura), con la escala a la derecha. Los festivos cuentan como domingos. Las columnas rayadas marcan los ratos tranquilos del día, que son el 25 % de sus horas con menos gente, con el horario y el número típico de personas debajo; la curva va en rojo en la hora más tranquila, con su propio número encima. En el resumen, cada fila es una piscina con todos los días juntos y su propia escala; pulsa una fila para ir a su gráfica.
 
 ## Resumen
 
@@ -55,6 +55,8 @@ Cada fila es un día típico: la línea muestra la ocupación de cada franja y l
 
 ![Ocupación típica de C.C. Aldabe](../charts/es/aldabe.svg)
 
+Cierra por obras el 1 de enero de 2027, hasta nuevo aviso.
+
 
 ## C.C. Iparralde
 
@@ -82,6 +84,6 @@ La piscina olímpica se configura en 50 metros (10 calles) los viernes de 15:00 
 
 ![Ocupación típica de C.C. Judimendi](../charts/es/judimendi.svg)
 
-Sin datos en las últimas 8 semanas: puede que esté cerrada.
+Cerrada por obras desde el 23 de junio de 2025, hasta nuevo aviso.
 
-<sub>Actualizado el 19/12/2026 22:01 · Muestreo cada 15 min en horario de apertura</sub>
+<sub>Actualizado el 20/12/2026 15:18 · Muestreo cada 15 min en horario de apertura</sub>

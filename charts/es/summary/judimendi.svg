@@ -15,7 +15,6 @@ text.a{fill:var(--accent)}
 .c.q{stroke:var(--ink);stroke-width:2.25}
 .c.a{stroke:var(--accent);stroke-width:2.25}
 .h{fill:none;stroke:var(--mute);stroke-width:1;stroke-opacity:.2}
-.h.a{stroke:var(--accent)}
 </style>
 <defs>
 </defs>
@@ -26,5 +25,5 @@ text.a{fill:var(--accent)}
 <g class="t">
 </g>
 <text x="20" y="16" text-anchor="start" class="o">C.C. Judimendi</text>
-<text x="20" y="74" text-anchor="start" class="m">sin datos</text>
+<text x="20" y="74" text-anchor="start" class="m">cerrada</text>
 </svg>

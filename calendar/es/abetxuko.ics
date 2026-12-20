@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:abetxuko-20261121-1@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T143000
-DTEND;TZID=Europe/Madrid:20261121T153000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:Pol. Abetxuko: un sábado típico hay unas 7 personas en esta h
- ora (aforo 180). Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abetxuko-20261121-2@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T203000
-DTEND;TZID=Europe/Madrid:20261121T213000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. Abetxuko: un sábado típico hay unas 8 personas en esta h
- ora (aforo 180). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abetxuko-20261121-3@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T080000
-DTEND;TZID=Europe/Madrid:20261121T090000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. Abetxuko: un sábado típico hay unas 8 personas en esta h
- ora (aforo 180). Es la 3ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:abetxuko-20261122-1@swim-time
 DTSTAMP:20261122T210133Z
 DTSTART;TZID=Europe/Madrid:20261122T153000
@@ -1594,12 +1540,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261220-1@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261220T080000
 DTEND;TZID=Europe/Madrid:20261220T090000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 6 personas en esta h
- ora (aforo 180). Es la 1ª hora más tranquila del día.
+SUMMARY:Piscina (Tranquila 08:00–09:00)
+DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 5 personas (aforo 18
+ 0). Es el momento más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1612,30 +1558,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261220-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T153000
-DTEND;TZID=Europe/Madrid:20261220T163000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 6 personas en esta h
- ora (aforo 180). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abetxuko-20261220-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T173000
-DTEND;TZID=Europe/Madrid:20261220T183000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 8 personas en esta h
- ora (aforo 180). Es la 3ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261220T143000
+DTEND;TZID=Europe/Madrid:20261220T180000
+SUMMARY:Piscina (Tranquila 14:30–18:00)
+DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 6 personas (aforo 18
+ 0).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1648,12 +1576,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261221-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T143000
-DTEND;TZID=Europe/Madrid:20261221T153000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:Pol. Abetxuko: un lunes típico hay unas 6 personas en esta hor
- a (aforo 180). Es la 1ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261221T133000
+DTEND;TZID=Europe/Madrid:20261221T160000
+SUMMARY:Piscina (Tranquila 13:30–16:00)
+DESCRIPTION:Pol. Abetxuko: un lunes típico hay unas 8 personas (aforo 180)
+ . La hora más tranquila es 14:30–15:30\, con unas 6. Es el momento más
+  tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1666,30 +1595,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261221-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261221T080000
-DTEND;TZID=Europe/Madrid:20261221T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. Abetxuko: un lunes típico hay unas 9 personas en esta hor
- a (aforo 180). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abetxuko-20261221-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T100000
-DTEND;TZID=Europe/Madrid:20261221T110000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. Abetxuko: un lunes típico hay unas 17 personas en esta ho
- ra (aforo 180). Es la 3ª hora más tranquila del día.
+DTEND;TZID=Europe/Madrid:20261221T100000
+SUMMARY:Piscina (Tranquila 08:00–10:00)
+DESCRIPTION:Pol. Abetxuko: un lunes típico hay unas 10 personas (aforo 180
+ ). La hora más tranquila es 08:00–09:00\, con unas 9.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1702,12 +1613,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261222-1@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261222T080000
-DTEND;TZID=Europe/Madrid:20261222T090000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:Pol. Abetxuko: un martes típico hay unas 6 personas en esta ho
- ra (aforo 180). Es la 1ª hora más tranquila del día.
+DTEND;TZID=Europe/Madrid:20261222T093000
+SUMMARY:Piscina (Tranquila 08:00–09:30)
+DESCRIPTION:Pol. Abetxuko: un martes típico hay unas 8 personas (aforo 180
+ ). La hora más tranquila es 08:00–09:00\, con unas 7. Es el momento má
+ s tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1720,30 +1632,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261222-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261222T150000
-DTEND;TZID=Europe/Madrid:20261222T160000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. Abetxuko: un martes típico hay unas 8 personas en esta ho
- ra (aforo 180). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abetxuko-20261222-3@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261222T130000
-DTEND;TZID=Europe/Madrid:20261222T140000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. Abetxuko: un martes típico hay unas 12 personas en esta h
- ora (aforo 180). Es la 3ª hora más tranquila del día.
+DTEND;TZID=Europe/Madrid:20261222T163000
+SUMMARY:Piscina (Tranquila 13:00–16:30)
+DESCRIPTION:Pol. Abetxuko: un martes típico hay unas 11 personas (aforo 18
+ 0). La hora más tranquila es 15:00–16:00\, con unas 9.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1756,12 +1650,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261223-1@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261223T080000
-DTEND;TZID=Europe/Madrid:20261223T090000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:Pol. Abetxuko: un miércoles típico hay unas 7 personas en est
- a hora (aforo 180). Es la 1ª hora más tranquila del día.
+DTEND;TZID=Europe/Madrid:20261223T093000
+SUMMARY:Piscina (Tranquila 08:00–09:30)
+DESCRIPTION:Pol. Abetxuko: un miércoles típico hay unas 8 personas (aforo
+  180). La hora más tranquila es 08:00–09:00\, con unas 7. Es el momento
+  más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1774,30 +1669,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261223-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T150000
-DTEND;TZID=Europe/Madrid:20261223T160000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. Abetxuko: un miércoles típico hay unas 7 personas en est
- a hora (aforo 180). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abetxuko-20261223-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T100000
-DTEND;TZID=Europe/Madrid:20261223T110000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. Abetxuko: un miércoles típico hay unas 16 personas en es
- ta hora (aforo 180). Es la 3ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261223T140000
+DTEND;TZID=Europe/Madrid:20261223T170000
+SUMMARY:Piscina (Tranquila 14:00–17:00)
+DESCRIPTION:Pol. Abetxuko: un miércoles típico hay unas 9 personas (aforo
+  180). La hora más tranquila es 15:00–16:00\, con unas 7.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1810,12 +1687,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261224-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T143000
-DTEND;TZID=Europe/Madrid:20261224T153000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:Pol. Abetxuko: un jueves típico hay unas 7 personas en esta ho
- ra (aforo 180). Es la 1ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261224T080000
+DTEND;TZID=Europe/Madrid:20261224T093000
+SUMMARY:Piscina (Tranquila 08:00–09:30)
+DESCRIPTION:Pol. Abetxuko: un jueves típico hay unas 10 personas (aforo 18
+ 0). La hora más tranquila es 08:00–09:00\, con unas 8. Es el momento m
+ ás tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1828,12 +1706,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261224-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T080000
-DTEND;TZID=Europe/Madrid:20261224T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. Abetxuko: un jueves típico hay unas 8 personas en esta ho
- ra (aforo 180). Es la 2ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261224T130000
+DTEND;TZID=Europe/Madrid:20261224T143000
+SUMMARY:Piscina (Tranquila 13:00–14:30)
+DESCRIPTION:Pol. Abetxuko: un jueves típico hay unas 12 personas (aforo 18
+ 0). La hora más tranquila es 13:30–14:30\, con unas 11.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1845,13 +1723,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:abetxuko-20261224-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T100000
-DTEND;TZID=Europe/Madrid:20261224T110000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. Abetxuko: un jueves típico hay unas 18 personas en esta h
- ora (aforo 180). Es la 3ª hora más tranquila del día.
+UID:abetxuko-20261226-1@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T140000
+DTEND;TZID=Europe/Madrid:20261226T170000
+SUMMARY:Piscina (Tranquila 14:00–17:00)
+DESCRIPTION:Pol. Abetxuko: un sábado típico hay unas 7 personas (aforo 18
+ 0). Es el momento más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1863,13 +1741,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:abetxuko-20261225-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T143000
-DTEND;TZID=Europe/Madrid:20261225T153000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:Pol. Abetxuko: un viernes típico hay unas 8 personas en esta h
- ora (aforo 180). Es la 1ª hora más tranquila del día.
+UID:abetxuko-20261226-2@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T203000
+DTEND;TZID=Europe/Madrid:20261226T213000
+SUMMARY:Piscina (Tranquila 20:30–21:30)
+DESCRIPTION:Pol. Abetxuko: un sábado típico hay unas 7 personas (aforo 18
+ 0).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1881,31 +1759,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:abetxuko-20261225-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T080000
-DTEND;TZID=Europe/Madrid:20261225T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. Abetxuko: un viernes típico hay unas 10 personas en esta 
- hora (aforo 180). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abetxuko-20261225-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T123000
-DTEND;TZID=Europe/Madrid:20261225T133000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. Abetxuko: un viernes típico hay unas 14 personas en esta 
- hora (aforo 180). Es la 3ª hora más tranquila del día.
+UID:abetxuko-20261226-3@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T080000
+DTEND;TZID=Europe/Madrid:20261226T090000
+SUMMARY:Piscina (Tranquila 08:00–09:00)
+DESCRIPTION:Pol. Abetxuko: un sábado típico hay unas 7 personas (aforo 18
+ 0).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz

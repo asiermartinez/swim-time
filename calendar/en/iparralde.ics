@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:iparralde-20261121-1@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T203000
-DTEND;TZID=Europe/Madrid:20261121T213000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Iparralde: on a typical Saturday there are about 12 people
-  at this time (capacity 182). It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_9_4_3
-LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
- Iparralde":geo:42.85507,-2.66751
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:iparralde-20261121-2@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T150000
-DTEND;TZID=Europe/Madrid:20261121T160000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Iparralde: on a typical Saturday there are about 13 people
-  at this time (capacity 182). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_9_4_3
-LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
- Iparralde":geo:42.85507,-2.66751
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:iparralde-20261121-3@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T170000
-DTEND;TZID=Europe/Madrid:20261121T180000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Iparralde: on a typical Saturday there are about 13 people
-  at this time (capacity 182). It is the #3 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_9_4_3
-LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
- Iparralde":geo:42.85507,-2.66751
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:iparralde-20261122-1@swim-time
 DTSTAMP:20261122T210133Z
 DTSTART;TZID=Europe/Madrid:20261122T170000
@@ -1594,12 +1540,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261220-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T170000
-DTEND;TZID=Europe/Madrid:20261220T180000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Iparralde: on a typical Sunday there are about 9 people at
-  this time (capacity 182). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261220T140000
+DTEND;TZID=Europe/Madrid:20261220T163000
+SUMMARY:Pool (Quiet 14:00–16:30)
+DESCRIPTION:C.C. Iparralde: on a typical Sunday there are about 12 people (
+ capacity 182). The quietest hour is 15:00–16:00\, with about 11. It is t
+ he quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1612,12 +1559,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261220-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T143000
-DTEND;TZID=Europe/Madrid:20261220T153000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Iparralde: on a typical Sunday there are about 12 people a
- t this time (capacity 182). It is the #2 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261220T170000
+DTEND;TZID=Europe/Madrid:20261220T183000
+SUMMARY:Pool (Quiet 17:00–18:30)
+DESCRIPTION:C.C. Iparralde: on a typical Sunday there are about 13 people (
+ capacity 182). The quietest hour is 17:00–18:00\, with about 12.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1630,12 +1577,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261220-3@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261220T203000
 DTEND;TZID=Europe/Madrid:20261220T213000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Iparralde: on a typical Sunday there are about 13 people a
- t this time (capacity 182). It is the #3 quietest hour of the day.
+SUMMARY:Pool (Quiet 20:30–21:30)
+DESCRIPTION:C.C. Iparralde: on a typical Sunday there are about 13 people (
+ capacity 182).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1648,12 +1595,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261221-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T150000
-DTEND;TZID=Europe/Madrid:20261221T160000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Iparralde: on a typical Monday there are about 14 people a
- t this time (capacity 182). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261221T133000
+DTEND;TZID=Europe/Madrid:20261221T163000
+SUMMARY:Pool (Quiet 13:30–16:30)
+DESCRIPTION:C.C. Iparralde: on a typical Monday there are about 18 people (
+ capacity 182). The quietest hour is 15:00–16:00\, with about 14. It is t
+ he quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1666,30 +1614,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261221-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261221T103000
-DTEND;TZID=Europe/Madrid:20261221T113000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Iparralde: on a typical Monday there are about 19 people a
- t this time (capacity 182). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_9_4_3
-LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
- Iparralde":geo:42.85507,-2.66751
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:iparralde-20261221-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T130000
-DTEND;TZID=Europe/Madrid:20261221T140000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Iparralde: on a typical Monday there are about 24 people a
- t this time (capacity 182). It is the #3 quietest hour of the day.
+DTEND;TZID=Europe/Madrid:20261221T120000
+SUMMARY:Pool (Quiet 10:30–12:00)
+DESCRIPTION:C.C. Iparralde: on a typical Monday there are about 18 people (
+ capacity 182).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1702,12 +1632,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261222-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261222T143000
-DTEND;TZID=Europe/Madrid:20261222T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 20 people 
- at this time (capacity 182). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261222T133000
+DTEND;TZID=Europe/Madrid:20261222T163000
+SUMMARY:Pool (Quiet 13:30–16:30)
+DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 22 people 
+ (capacity 182). The quietest hour is 14:30–15:30\, with about 20. It is 
+ the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1720,12 +1651,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261222-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261222T100000
-DTEND;TZID=Europe/Madrid:20261222T110000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 21 people 
- at this time (capacity 182). It is the #2 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261222T093000
+DTEND;TZID=Europe/Madrid:20261222T113000
+SUMMARY:Pool (Quiet 09:30–11:30)
+DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 22 people 
+ (capacity 182). The quietest hour is 10:00–11:00\, with about 21.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1738,12 +1669,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261222-3@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261222T080000
 DTEND;TZID=Europe/Madrid:20261222T090000
-SUMMARY:Pool (Quiet hour #3)
+SUMMARY:Pool (Quiet 08:00–09:00)
 DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 24 people 
- at this time (capacity 182). It is the #3 quietest hour of the day.
+ (capacity 182).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1756,12 +1687,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261223-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T143000
-DTEND;TZID=Europe/Madrid:20261223T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Iparralde: on a typical Wednesday there are about 16 peopl
- e at this time (capacity 182). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261223T133000
+DTEND;TZID=Europe/Madrid:20261223T163000
+SUMMARY:Pool (Quiet 13:30–16:30)
+DESCRIPTION:C.C. Iparralde: on a typical Wednesday there are about 17 peopl
+ e (capacity 182). The quietest hour is 14:30–15:30\, with about 16. It i
+ s the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1774,30 +1706,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261223-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T113000
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261223T110000
 DTEND;TZID=Europe/Madrid:20261223T123000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Iparralde: on a typical Wednesday there are about 19 peopl
- e at this time (capacity 182). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_9_4_3
-LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
- Iparralde":geo:42.85507,-2.66751
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:iparralde-20261223-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T093000
-DTEND;TZID=Europe/Madrid:20261223T103000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Iparralde: on a typical Wednesday there are about 27 peopl
- e at this time (capacity 182). It is the #3 quietest hour of the day.
+SUMMARY:Pool (Quiet 11:00–12:30)
+DESCRIPTION:C.C. Iparralde: on a typical Wednesday there are about 20 peopl
+ e (capacity 182). The quietest hour is 11:30–12:30\, with about 19.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1810,12 +1724,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261224-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T150000
-DTEND;TZID=Europe/Madrid:20261224T160000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Iparralde: on a typical Thursday there are about 14 people
-  at this time (capacity 182). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261224T133000
+DTEND;TZID=Europe/Madrid:20261224T143000
+SUMMARY:Pool (Quiet 13:30–14:30)
+DESCRIPTION:C.C. Iparralde: on a typical Thursday there are about 18 people
+  (capacity 182). It is the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1828,12 +1742,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261224-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261224T100000
-DTEND;TZID=Europe/Madrid:20261224T110000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Iparralde: on a typical Thursday there are about 23 people
-  at this time (capacity 182). It is the #2 quietest hour of the day.
+DTEND;TZID=Europe/Madrid:20261224T113000
+SUMMARY:Pool (Quiet 10:00–11:30)
+DESCRIPTION:C.C. Iparralde: on a typical Thursday there are about 24 people
+  (capacity 182). The quietest hour is 10:00–11:00\, with about 23.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1846,12 +1760,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261224-3@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261224T080000
 DTEND;TZID=Europe/Madrid:20261224T090000
-SUMMARY:Pool (Quiet hour #3)
+SUMMARY:Pool (Quiet 08:00–09:00)
 DESCRIPTION:C.C. Iparralde: on a typical Thursday there are about 24 people
-  at this time (capacity 182). It is the #3 quietest hour of the day.
+  (capacity 182).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1863,13 +1777,14 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:iparralde-20261225-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T143000
-DTEND;TZID=Europe/Madrid:20261225T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Iparralde: on a typical Friday there are about 14 people a
- t this time (capacity 182). It is the #1 quietest hour of the day.
+UID:iparralde-20261226-1@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T200000
+DTEND;TZID=Europe/Madrid:20261226T213000
+SUMMARY:Pool (Quiet 20:00–21:30)
+DESCRIPTION:C.C. Iparralde: on a typical Saturday there are about 13 people
+  (capacity 182). The quietest hour is 20:30–21:30\, with about 12. It is
+  the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1881,13 +1796,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:iparralde-20261225-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T203000
-DTEND;TZID=Europe/Madrid:20261225T213000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Iparralde: on a typical Friday there are about 16 people a
- t this time (capacity 182). It is the #2 quietest hour of the day.
+UID:iparralde-20261226-2@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T143000
+DTEND;TZID=Europe/Madrid:20261226T163000
+SUMMARY:Pool (Quiet 14:30–16:30)
+DESCRIPTION:C.C. Iparralde: on a typical Saturday there are about 14 people
+  (capacity 182).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1899,13 +1814,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:iparralde-20261225-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T163000
-DTEND;TZID=Europe/Madrid:20261225T173000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Iparralde: on a typical Friday there are about 18 people a
- t this time (capacity 182). It is the #3 quietest hour of the day.
+UID:iparralde-20261226-3@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T170000
+DTEND;TZID=Europe/Madrid:20261226T183000
+SUMMARY:Pool (Quiet 17:00–18:30)
+DESCRIPTION:C.C. Iparralde: on a typical Saturday there are about 14 people
+  (capacity 182).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz

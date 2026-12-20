@@ -26,4 +26,17 @@ TZNAME:CET
 TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:judimendi-closed-20250623@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;VALUE=DATE:20250623
+DTEND;VALUE=DATE:20250624
+SUMMARY:Pool closed for building works
+DESCRIPTION:C.C. Judimendi: closed from 23 June 2025 until further notice. 
+ This calendar will show quiet hours again when it reopens.
+URL:https://blogs.vitoria-gasteiz.org/medios/2026/12/16/judimendi-el-centro
+ -civico-judimendi-recuperara-el-7-de-enero-el-grueso-de-su-actividad-a-fal
+ ta-de-la-reapertura-de-la-piscina/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:aldabe-20261121-1@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T150000
-DTEND;TZID=Europe/Madrid:20261121T160000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Aldabe: on a typical Saturday there are about 11 people at
-  this time (capacity 170). It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_7_4_2
-LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Portal de Arriaga, 1
- A, 01012 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TIT
- LE="C.C. Aldabe":geo:42.85228,-2.67335
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:aldabe-20261121-2@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T080000
-DTEND;TZID=Europe/Madrid:20261121T090000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Aldabe: on a typical Saturday there are about 12 people at
-  this time (capacity 170). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_7_4_2
-LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Portal de Arriaga, 1
- A, 01012 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TIT
- LE="C.C. Aldabe":geo:42.85228,-2.67335
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:aldabe-20261121-3@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T203000
-DTEND;TZID=Europe/Madrid:20261121T213000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Aldabe: on a typical Saturday there are about 15 people at
-  this time (capacity 170). It is the #3 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_7_4_2
-LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Portal de Arriaga, 1
- A, 01012 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TIT
- LE="C.C. Aldabe":geo:42.85228,-2.67335
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:aldabe-20261122-1@swim-time
 DTSTAMP:20261122T210133Z
 DTSTART;TZID=Europe/Madrid:20261122T143000
@@ -1594,12 +1540,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261220-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T150000
-DTEND;TZID=Europe/Madrid:20261220T160000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Aldabe: on a typical Sunday there are about 10 people at t
- his time (capacity 170). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261220T133000
+DTEND;TZID=Europe/Madrid:20261220T170000
+SUMMARY:Pool (Quiet 13:30–17:00)
+DESCRIPTION:C.C. Aldabe: on a typical Sunday there are about 11 people (cap
+ acity 170). The quietest hour is 15:00–16:00\, with about 9. It is the q
+ uietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1612,30 +1559,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261220-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261220T080000
 DTEND;TZID=Europe/Madrid:20261220T090000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Aldabe: on a typical Sunday there are about 12 people at t
- his time (capacity 170). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_7_4_2
-LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Portal de Arriaga, 1
- A, 01012 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TIT
- LE="C.C. Aldabe":geo:42.85228,-2.67335
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:aldabe-20261220-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T100000
-DTEND;TZID=Europe/Madrid:20261220T110000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Aldabe: on a typical Sunday there are about 15 people at t
- his time (capacity 170). It is the #3 quietest hour of the day.
+SUMMARY:Pool (Quiet 08:00–09:00)
+DESCRIPTION:C.C. Aldabe: on a typical Sunday there are about 12 people (cap
+ acity 170).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1648,12 +1577,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261221-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T143000
-DTEND;TZID=Europe/Madrid:20261221T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Aldabe: on a typical Monday there are about 18 people at t
- his time (capacity 170). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261221T133000
+DTEND;TZID=Europe/Madrid:20261221T160000
+SUMMARY:Pool (Quiet 13:30–16:00)
+DESCRIPTION:C.C. Aldabe: on a typical Monday there are about 20 people (cap
+ acity 170). The quietest hour is 14:30–15:30\, with about 18. It is the 
+ quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1666,12 +1596,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261221-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T100000
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261221T093000
 DTEND;TZID=Europe/Madrid:20261221T110000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Aldabe: on a typical Monday there are about 18 people at t
- his time (capacity 170). It is the #2 quietest hour of the day.
+SUMMARY:Pool (Quiet 09:30–11:00)
+DESCRIPTION:C.C. Aldabe: on a typical Monday there are about 19 people (cap
+ acity 170). The quietest hour is 10:00–11:00\, with about 18.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1684,12 +1614,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261221-3@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261221T080000
 DTEND;TZID=Europe/Madrid:20261221T090000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Aldabe: on a typical Monday there are about 20 people at t
- his time (capacity 170). It is the #3 quietest hour of the day.
+SUMMARY:Pool (Quiet 08:00–09:00)
+DESCRIPTION:C.C. Aldabe: on a typical Monday there are about 20 people (cap
+ acity 170).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1702,12 +1632,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261222-1@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261222T080000
 DTEND;TZID=Europe/Madrid:20261222T090000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Aldabe: on a typical Tuesday there are about 14 people at 
- this time (capacity 170). It is the #1 quietest hour of the day.
+SUMMARY:Pool (Quiet 08:00–09:00)
+DESCRIPTION:C.C. Aldabe: on a typical Tuesday there are about 16 people (ca
+ pacity 170). It is the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1720,12 +1650,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261222-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261222T100000
 DTEND;TZID=Europe/Madrid:20261222T110000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Aldabe: on a typical Tuesday there are about 17 people at 
- this time (capacity 170). It is the #2 quietest hour of the day.
+SUMMARY:Pool (Quiet 10:00–11:00)
+DESCRIPTION:C.C. Aldabe: on a typical Tuesday there are about 18 people (ca
+ pacity 170).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1738,12 +1668,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261222-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261222T133000
-DTEND;TZID=Europe/Madrid:20261222T143000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Aldabe: on a typical Tuesday there are about 18 people at 
- this time (capacity 170). It is the #3 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261222T130000
+DTEND;TZID=Europe/Madrid:20261222T163000
+SUMMARY:Pool (Quiet 13:00–16:30)
+DESCRIPTION:C.C. Aldabe: on a typical Tuesday there are about 18 people (ca
+ pacity 170).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1756,12 +1686,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261223-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T143000
-DTEND;TZID=Europe/Madrid:20261223T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Aldabe: on a typical Wednesday there are about 15 people a
- t this time (capacity 170). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261223T133000
+DTEND;TZID=Europe/Madrid:20261223T163000
+SUMMARY:Pool (Quiet 13:30–16:30)
+DESCRIPTION:C.C. Aldabe: on a typical Wednesday there are about 18 people (
+ capacity 170). The quietest hour is 14:30–15:30\, with about 15. It is t
+ he quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1774,12 +1705,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261223-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261223T080000
 DTEND;TZID=Europe/Madrid:20261223T090000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Aldabe: on a typical Wednesday there are about 18 people a
- t this time (capacity 170). It is the #2 quietest hour of the day.
+SUMMARY:Pool (Quiet 08:00–09:00)
+DESCRIPTION:C.C. Aldabe: on a typical Wednesday there are about 18 people (
+ capacity 170).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1792,12 +1723,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261223-3@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261223T100000
 DTEND;TZID=Europe/Madrid:20261223T110000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Aldabe: on a typical Wednesday there are about 19 people a
- t this time (capacity 170). It is the #3 quietest hour of the day.
+SUMMARY:Pool (Quiet 10:00–11:00)
+DESCRIPTION:C.C. Aldabe: on a typical Wednesday there are about 19 people (
+ capacity 170).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1810,12 +1741,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261224-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T143000
-DTEND;TZID=Europe/Madrid:20261224T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Aldabe: on a typical Thursday there are about 10 people at
-  this time (capacity 170). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261224T080000
+DTEND;TZID=Europe/Madrid:20261224T090000
+SUMMARY:Pool (Quiet 08:00–09:00)
+DESCRIPTION:C.C. Aldabe: on a typical Thursday there are about 13 people (c
+ apacity 170). It is the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1828,12 +1759,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261224-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T080000
-DTEND;TZID=Europe/Madrid:20261224T090000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Aldabe: on a typical Thursday there are about 13 people at
-  this time (capacity 170). It is the #2 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261224T130000
+DTEND;TZID=Europe/Madrid:20261224T143000
+SUMMARY:Pool (Quiet 13:00–14:30)
+DESCRIPTION:C.C. Aldabe: on a typical Thursday there are about 14 people (c
+ apacity 170).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1846,12 +1777,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261224-3@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261224T100000
 DTEND;TZID=Europe/Madrid:20261224T110000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Aldabe: on a typical Thursday there are about 15 people at
-  this time (capacity 170). It is the #3 quietest hour of the day.
+SUMMARY:Pool (Quiet 10:00–11:00)
+DESCRIPTION:C.C. Aldabe: on a typical Thursday there are about 15 people (c
+ apacity 170).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1863,13 +1794,14 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aldabe-20261225-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T163000
-DTEND;TZID=Europe/Madrid:20261225T173000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Aldabe: on a typical Friday there are about 13 people at t
- his time (capacity 170). It is the #1 quietest hour of the day.
+UID:aldabe-20261226-1@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T143000
+DTEND;TZID=Europe/Madrid:20261226T170000
+SUMMARY:Pool (Quiet 14:30–17:00)
+DESCRIPTION:C.C. Aldabe: on a typical Saturday there are about 13 people (c
+ apacity 170). The quietest hour is 15:00–16:00\, with about 11. It is th
+ e quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1881,13 +1813,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aldabe-20261225-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T143000
-DTEND;TZID=Europe/Madrid:20261225T153000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Aldabe: on a typical Friday there are about 13 people at t
- his time (capacity 170). It is the #2 quietest hour of the day.
+UID:aldabe-20261226-2@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T080000
+DTEND;TZID=Europe/Madrid:20261226T090000
+SUMMARY:Pool (Quiet 08:00–09:00)
+DESCRIPTION:C.C. Aldabe: on a typical Saturday there are about 12 people (c
+ apacity 170).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1899,13 +1831,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:aldabe-20261225-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T100000
-DTEND;TZID=Europe/Madrid:20261225T110000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Aldabe: on a typical Friday there are about 14 people at t
- his time (capacity 170). It is the #3 quietest hour of the day.
+UID:aldabe-20261226-3@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T193000
+DTEND;TZID=Europe/Madrid:20261226T213000
+SUMMARY:Pool (Quiet 19:30–21:30)
+DESCRIPTION:C.C. Aldabe: on a typical Saturday there are about 15 people (c
+ apacity 170). The quietest hour is 20:30–21:30\, with about 14.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1914,6 +1846,19 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Portal de Arriaga, 1
  LE="C.C. Aldabe":geo:42.85228,-2.67335
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
 STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aldabe-closed-20270101@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Pool closed for building works
+DESCRIPTION:C.C. Aldabe: closed from 1 January 2027 until further notice. T
+ his calendar will show quiet hours again when it reopens.
+URL:https://blogs.vitoria-gasteiz.org/medios/2026/11/24/las-obras-de-rehabi
+ litacion-energetica-del-centro-civico-aldabe-comenzaran-en-febrero-y-se-ex
+ tenderan-durante-18-meses/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

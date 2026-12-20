@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ibaiondo-20261121-1@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T080000
-DTEND;TZID=Europe/Madrid:20261121T090000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Ibaiondo: on a typical Saturday there are about 16 people 
- at this time (capacity 250). It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261121-2@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T153000
-DTEND;TZID=Europe/Madrid:20261121T163000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Ibaiondo: on a typical Saturday there are about 22 people 
- at this time (capacity 250). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261121-3@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T203000
-DTEND;TZID=Europe/Madrid:20261121T213000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Ibaiondo: on a typical Saturday there are about 26 people 
- at this time (capacity 250). It is the #3 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ibaiondo-20261122-1@swim-time
 DTSTAMP:20261122T210133Z
 DTSTART;TZID=Europe/Madrid:20261122T080000
@@ -1594,12 +1540,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261220-1@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261220T080000
-DTEND;TZID=Europe/Madrid:20261220T090000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Ibaiondo: on a typical Sunday there are about 18 people at
-  this time (capacity 250). It is the #1 quietest hour of the day.
+DTEND;TZID=Europe/Madrid:20261220T103000
+SUMMARY:Pool (Quiet 08:00–10:30)
+DESCRIPTION:C.C. Ibaiondo: on a typical Sunday there are about 22 people (c
+ apacity 250). The quietest hour is 08:00–09:00\, with about 17. It is th
+ e quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1612,30 +1559,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261220-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T153000
-DTEND;TZID=Europe/Madrid:20261220T163000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Ibaiondo: on a typical Sunday there are about 22 people at
-  this time (capacity 250). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261220-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T203000
-DTEND;TZID=Europe/Madrid:20261220T213000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Ibaiondo: on a typical Sunday there are about 28 people at
-  this time (capacity 250). It is the #3 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261220T150000
+DTEND;TZID=Europe/Madrid:20261220T170000
+SUMMARY:Pool (Quiet 15:00–17:00)
+DESCRIPTION:C.C. Ibaiondo: on a typical Sunday there are about 26 people (c
+ apacity 250). The quietest hour is 15:30–16:30\, with about 24.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1648,48 +1577,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261221-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T143000
-DTEND;TZID=Europe/Madrid:20261221T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Ibaiondo: on a typical Monday there are about 18 people at
-  this time (capacity 250). It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261221-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T080000
-DTEND;TZID=Europe/Madrid:20261221T090000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Ibaiondo: on a typical Monday there are about 26 people at
-  this time (capacity 250). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261221-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T203000
-DTEND;TZID=Europe/Madrid:20261221T213000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Ibaiondo: on a typical Monday there are about 26 people at
-  this time (capacity 250). It is the #3 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261221T130000
+DTEND;TZID=Europe/Madrid:20261221T170000
+SUMMARY:Pool (Quiet 13:00–17:00)
+DESCRIPTION:C.C. Ibaiondo: on a typical Monday there are about 21 people (c
+ apacity 250). The quietest hour is 14:30–15:30\, with about 18. It is th
+ e quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1702,12 +1596,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261222-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261222T150000
-DTEND;TZID=Europe/Madrid:20261222T160000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Ibaiondo: on a typical Tuesday there are about 18 people a
- t this time (capacity 250). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261222T130000
+DTEND;TZID=Europe/Madrid:20261222T163000
+SUMMARY:Pool (Quiet 13:00–16:30)
+DESCRIPTION:C.C. Ibaiondo: on a typical Tuesday there are about 20 people (
+ capacity 250). The quietest hour is 15:00–16:00\, with about 18. It is t
+ he quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1720,30 +1615,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261222-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261222T080000
 DTEND;TZID=Europe/Madrid:20261222T090000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Ibaiondo: on a typical Tuesday there are about 22 people a
- t this time (capacity 250). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261222-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261222T130000
-DTEND;TZID=Europe/Madrid:20261222T140000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Ibaiondo: on a typical Tuesday there are about 25 people a
- t this time (capacity 250). It is the #3 quietest hour of the day.
+SUMMARY:Pool (Quiet 08:00–09:00)
+DESCRIPTION:C.C. Ibaiondo: on a typical Tuesday there are about 22 people (
+ capacity 250).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1756,12 +1633,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261223-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T140000
-DTEND;TZID=Europe/Madrid:20261223T150000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Ibaiondo: on a typical Wednesday there are about 16 people
-  at this time (capacity 250). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261223T130000
+DTEND;TZID=Europe/Madrid:20261223T163000
+SUMMARY:Pool (Quiet 13:00–16:30)
+DESCRIPTION:C.C. Ibaiondo: on a typical Wednesday there are about 20 people
+  (capacity 250). The quietest hour is 14:00–15:00\, with about 16. It is
+  the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1774,30 +1652,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261223-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261223T080000
 DTEND;TZID=Europe/Madrid:20261223T090000
-SUMMARY:Pool (Quiet hour #2)
+SUMMARY:Pool (Quiet 08:00–09:00)
 DESCRIPTION:C.C. Ibaiondo: on a typical Wednesday there are about 22 people
-  at this time (capacity 250). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261223-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T160000
-DTEND;TZID=Europe/Madrid:20261223T170000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Ibaiondo: on a typical Wednesday there are about 27 people
-  at this time (capacity 250). It is the #3 quietest hour of the day.
+  (capacity 250).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1810,12 +1670,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261224-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T150000
-DTEND;TZID=Europe/Madrid:20261224T160000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Ibaiondo: on a typical Thursday there are about 15 people 
- at this time (capacity 250). It is the #1 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261224T130000
+DTEND;TZID=Europe/Madrid:20261224T143000
+SUMMARY:Pool (Quiet 13:00–14:30)
+DESCRIPTION:C.C. Ibaiondo: on a typical Thursday there are about 21 people 
+ (capacity 250). The quietest hour is 13:30–14:30\, with about 18. It is 
+ the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1828,12 +1689,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261224-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261224T080000
 DTEND;TZID=Europe/Madrid:20261224T090000
-SUMMARY:Pool (Quiet hour #2)
+SUMMARY:Pool (Quiet 08:00–09:00)
 DESCRIPTION:C.C. Ibaiondo: on a typical Thursday there are about 22 people 
- at this time (capacity 250). It is the #2 quietest hour of the day.
+ (capacity 250).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1846,12 +1707,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261224-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T130000
-DTEND;TZID=Europe/Madrid:20261224T140000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Ibaiondo: on a typical Thursday there are about 22 people 
- at this time (capacity 250). It is the #3 quietest hour of the day.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261224T093000
+DTEND;TZID=Europe/Madrid:20261224T103000
+SUMMARY:Pool (Quiet 09:30–10:30)
+DESCRIPTION:C.C. Ibaiondo: on a typical Thursday there are about 24 people 
+ (capacity 250).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1863,13 +1724,14 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ibaiondo-20261225-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T143000
-DTEND;TZID=Europe/Madrid:20261225T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Ibaiondo: on a typical Friday there are about 18 people at
-  this time (capacity 250). It is the #1 quietest hour of the day.
+UID:ibaiondo-20261226-1@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T080000
+DTEND;TZID=Europe/Madrid:20261226T100000
+SUMMARY:Pool (Quiet 08:00–10:00)
+DESCRIPTION:C.C. Ibaiondo: on a typical Saturday there are about 20 people 
+ (capacity 250). The quietest hour is 08:00–09:00\, with about 17. It is 
+ the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1881,13 +1743,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ibaiondo-20261225-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T080000
-DTEND;TZID=Europe/Madrid:20261225T090000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Ibaiondo: on a typical Friday there are about 20 people at
-  this time (capacity 250). It is the #2 quietest hour of the day.
+UID:ibaiondo-20261226-2@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T150000
+DTEND;TZID=Europe/Madrid:20261226T170000
+SUMMARY:Pool (Quiet 15:00–17:00)
+DESCRIPTION:C.C. Ibaiondo: on a typical Saturday there are about 21 people 
+ (capacity 250). The quietest hour is 15:30–16:30\, with about 19.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1899,13 +1761,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ibaiondo-20261225-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T203000
-DTEND;TZID=Europe/Madrid:20261225T213000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Ibaiondo: on a typical Friday there are about 21 people at
-  this time (capacity 250). It is the #3 quietest hour of the day.
+UID:ibaiondo-20261226-3@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T203000
+DTEND;TZID=Europe/Madrid:20261226T213000
+SUMMARY:Pool (Quiet 20:30–21:30)
+DESCRIPTION:C.C. Ibaiondo: on a typical Saturday there are about 22 people 
+ (capacity 250).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz

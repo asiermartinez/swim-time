@@ -4,9 +4,9 @@
 
 **EN** | [ES](es/README.md)
 
-Typical occupancy of the indoor municipal pools by day of the week and 30-minute slot, calculated from the real-time occupancy published by the City Council. The quiet hours are also available as [calendars](calendar/en/README.md).
+Typical occupancy of the indoor municipal pools by day of the week and 30-minute slot, calculated from the real-time occupancy published by the City Council. The quiet times are also available as [calendars](calendar/en/README.md).
 
-Each row is a typical day: the line shows the occupancy of each slot and the strip below shades it from empty (light) to full (dark), with the scale on the right. The hatched columns mark the three quietest hours of the day, at least two hours apart, with the start time and the typical number of people below; the quietest is in red. In the summary, each row is a pool with all days combined and its own scale; click a row to go to its chart.
+Each row is a typical day: the line shows the occupancy of each slot and the strip below shades it from empty (light) to full (dark), with the scale on the right. Public holidays count as Sundays. The hatched columns mark the quiet times of the day, which are the quietest 25% of its hours, with the times and the typical number of people below; the curve is red at the quietest hour, with its own number above. In the summary, each row is a pool with all days combined and its own scale; click a row to go to its chart.
 
 ## Summary
 
@@ -55,6 +55,8 @@ Each row is a typical day: the line shows the occupancy of each slot and the str
 
 ![Typical occupancy of C.C. Aldabe](charts/en/aldabe.svg)
 
+Closes for building works on 1 January 2027, until further notice.
+
 
 ## C.C. Iparralde
 
@@ -82,6 +84,6 @@ The Olympic pool is set up as 50 metres (10 lanes) on Fridays from 15:00 to 21:3
 
 ![Typical occupancy of C.C. Judimendi](charts/en/judimendi.svg)
 
-No data in the last 8 weeks: it may be closed.
+Closed for building works since 23 June 2025, until further notice.
 
-<sub>Updated 19/12/2026 22:01 · Sampled every 15 min during opening hours</sub>
+<sub>Updated 20/12/2026 15:18 · Sampled every 15 min during opening hours</sub>

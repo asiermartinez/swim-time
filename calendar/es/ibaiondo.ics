@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ibaiondo-20261121-1@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T080000
-DTEND;TZID=Europe/Madrid:20261121T090000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Ibaiondo: un sábado típico hay unas 16 personas en esta 
- hora (aforo 250). Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261121-2@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T153000
-DTEND;TZID=Europe/Madrid:20261121T163000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Ibaiondo: un sábado típico hay unas 22 personas en esta 
- hora (aforo 250). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261121-3@swim-time
-DTSTAMP:20261121T210146Z
-DTSTART;TZID=Europe/Madrid:20261121T203000
-DTEND;TZID=Europe/Madrid:20261121T213000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Ibaiondo: un sábado típico hay unas 26 personas en esta 
- hora (aforo 250). Es la 3ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ibaiondo-20261122-1@swim-time
 DTSTAMP:20261122T210133Z
 DTSTART;TZID=Europe/Madrid:20261122T080000
@@ -1594,12 +1540,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261220-1@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261220T080000
-DTEND;TZID=Europe/Madrid:20261220T090000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Ibaiondo: un domingo típico hay unas 18 personas en esta 
- hora (aforo 250). Es la 1ª hora más tranquila del día.
+DTEND;TZID=Europe/Madrid:20261220T103000
+SUMMARY:Piscina (Tranquila 08:00–10:30)
+DESCRIPTION:C.C. Ibaiondo: un domingo típico hay unas 22 personas (aforo 2
+ 50). La hora más tranquila es 08:00–09:00\, con unas 17. Es el momento 
+ más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1612,30 +1559,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261220-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T153000
-DTEND;TZID=Europe/Madrid:20261220T163000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Ibaiondo: un domingo típico hay unas 22 personas en esta 
- hora (aforo 250). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261220-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261220T203000
-DTEND;TZID=Europe/Madrid:20261220T213000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Ibaiondo: un domingo típico hay unas 28 personas en esta 
- hora (aforo 250). Es la 3ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261220T150000
+DTEND;TZID=Europe/Madrid:20261220T170000
+SUMMARY:Piscina (Tranquila 15:00–17:00)
+DESCRIPTION:C.C. Ibaiondo: un domingo típico hay unas 26 personas (aforo 2
+ 50). La hora más tranquila es 15:30–16:30\, con unas 24.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1648,48 +1577,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261221-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T143000
-DTEND;TZID=Europe/Madrid:20261221T153000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Ibaiondo: un lunes típico hay unas 18 personas en esta ho
- ra (aforo 250). Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261221-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T080000
-DTEND;TZID=Europe/Madrid:20261221T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Ibaiondo: un lunes típico hay unas 26 personas en esta ho
- ra (aforo 250). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261221-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261221T203000
-DTEND;TZID=Europe/Madrid:20261221T213000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Ibaiondo: un lunes típico hay unas 26 personas en esta ho
- ra (aforo 250). Es la 3ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261221T130000
+DTEND;TZID=Europe/Madrid:20261221T170000
+SUMMARY:Piscina (Tranquila 13:00–17:00)
+DESCRIPTION:C.C. Ibaiondo: un lunes típico hay unas 21 personas (aforo 250
+ ). La hora más tranquila es 14:30–15:30\, con unas 18. Es el momento m
+ ás tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1702,12 +1596,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261222-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261222T150000
-DTEND;TZID=Europe/Madrid:20261222T160000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 18 personas en esta h
- ora (aforo 250). Es la 1ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261222T130000
+DTEND;TZID=Europe/Madrid:20261222T163000
+SUMMARY:Piscina (Tranquila 13:00–16:30)
+DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 20 personas (aforo 25
+ 0). La hora más tranquila es 15:00–16:00\, con unas 18. Es el momento m
+ ás tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1720,30 +1615,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261222-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261222T080000
 DTEND;TZID=Europe/Madrid:20261222T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 22 personas en esta h
- ora (aforo 250). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261222-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261222T130000
-DTEND;TZID=Europe/Madrid:20261222T140000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 25 personas en esta h
- ora (aforo 250). Es la 3ª hora más tranquila del día.
+SUMMARY:Piscina (Tranquila 08:00–09:00)
+DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 22 personas (aforo 25
+ 0).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1756,12 +1633,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261223-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T140000
-DTEND;TZID=Europe/Madrid:20261223T150000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Ibaiondo: un miércoles típico hay unas 16 personas en es
- ta hora (aforo 250). Es la 1ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261223T130000
+DTEND;TZID=Europe/Madrid:20261223T163000
+SUMMARY:Piscina (Tranquila 13:00–16:30)
+DESCRIPTION:C.C. Ibaiondo: un miércoles típico hay unas 20 personas (afor
+ o 250). La hora más tranquila es 14:00–15:00\, con unas 16. Es el momen
+ to más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1774,30 +1652,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261223-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261223T080000
 DTEND;TZID=Europe/Madrid:20261223T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Ibaiondo: un miércoles típico hay unas 22 personas en es
- ta hora (aforo 250). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261223-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261223T160000
-DTEND;TZID=Europe/Madrid:20261223T170000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Ibaiondo: un miércoles típico hay unas 27 personas en es
- ta hora (aforo 250). Es la 3ª hora más tranquila del día.
+SUMMARY:Piscina (Tranquila 08:00–09:00)
+DESCRIPTION:C.C. Ibaiondo: un miércoles típico hay unas 22 personas (afor
+ o 250).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1810,12 +1670,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261224-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T150000
-DTEND;TZID=Europe/Madrid:20261224T160000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Ibaiondo: un jueves típico hay unas 15 personas en esta h
- ora (aforo 250). Es la 1ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261224T130000
+DTEND;TZID=Europe/Madrid:20261224T143000
+SUMMARY:Piscina (Tranquila 13:00–14:30)
+DESCRIPTION:C.C. Ibaiondo: un jueves típico hay unas 21 personas (aforo 25
+ 0). La hora más tranquila es 13:30–14:30\, con unas 18. Es el momento m
+ ás tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1828,12 +1689,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261224-2@swim-time
-DTSTAMP:20261219T210115Z
+DTSTAMP:20261220T141840Z
 DTSTART;TZID=Europe/Madrid:20261224T080000
 DTEND;TZID=Europe/Madrid:20261224T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Ibaiondo: un jueves típico hay unas 22 personas en esta h
- ora (aforo 250). Es la 2ª hora más tranquila del día.
+SUMMARY:Piscina (Tranquila 08:00–09:00)
+DESCRIPTION:C.C. Ibaiondo: un jueves típico hay unas 22 personas (aforo 25
+ 0).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1846,12 +1707,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261224-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261224T130000
-DTEND;TZID=Europe/Madrid:20261224T140000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Ibaiondo: un jueves típico hay unas 22 personas en esta h
- ora (aforo 250). Es la 3ª hora más tranquila del día.
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261224T093000
+DTEND;TZID=Europe/Madrid:20261224T103000
+SUMMARY:Piscina (Tranquila 09:30–10:30)
+DESCRIPTION:C.C. Ibaiondo: un jueves típico hay unas 24 personas (aforo 25
+ 0).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1863,13 +1724,14 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ibaiondo-20261225-1@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T143000
-DTEND;TZID=Europe/Madrid:20261225T153000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Ibaiondo: un viernes típico hay unas 18 personas en esta 
- hora (aforo 250). Es la 1ª hora más tranquila del día.
+UID:ibaiondo-20261226-1@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T080000
+DTEND;TZID=Europe/Madrid:20261226T100000
+SUMMARY:Piscina (Tranquila 08:00–10:00)
+DESCRIPTION:C.C. Ibaiondo: un sábado típico hay unas 20 personas (aforo 2
+ 50). La hora más tranquila es 08:00–09:00\, con unas 17. Es el momento 
+ más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1881,13 +1743,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ibaiondo-20261225-2@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T080000
-DTEND;TZID=Europe/Madrid:20261225T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Ibaiondo: un viernes típico hay unas 20 personas en esta 
- hora (aforo 250). Es la 2ª hora más tranquila del día.
+UID:ibaiondo-20261226-2@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T150000
+DTEND;TZID=Europe/Madrid:20261226T170000
+SUMMARY:Piscina (Tranquila 15:00–17:00)
+DESCRIPTION:C.C. Ibaiondo: un sábado típico hay unas 21 personas (aforo 2
+ 50). La hora más tranquila es 15:30–16:30\, con unas 19.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
@@ -1899,13 +1761,13 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ibaiondo-20261225-3@swim-time
-DTSTAMP:20261219T210115Z
-DTSTART;TZID=Europe/Madrid:20261225T203000
-DTEND;TZID=Europe/Madrid:20261225T213000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Ibaiondo: un viernes típico hay unas 21 personas en esta 
- hora (aforo 250). Es la 3ª hora más tranquila del día.
+UID:ibaiondo-20261226-3@swim-time
+DTSTAMP:20261220T141840Z
+DTSTART;TZID=Europe/Madrid:20261226T203000
+DTEND;TZID=Europe/Madrid:20261226T213000
+SUMMARY:Piscina (Tranquila 20:30–21:30)
+DESCRIPTION:C.C. Ibaiondo: un sábado típico hay unas 22 personas (aforo 2
+ 50).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
