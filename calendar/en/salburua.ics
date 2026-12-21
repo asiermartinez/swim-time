@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:salburua-20261122-1@swim-time
-DTSTAMP:20261122T210133Z
-DTSTART;TZID=Europe/Madrid:20261122T080000
-DTEND;TZID=Europe/Madrid:20261122T090000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Salburua: on a typical Sunday there are about 6 people at 
- this time (capacity 180). It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_723d698f_14d333feed3__7f12
-LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
- 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Salburua":geo:42.84395,-2.65129
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:salburua-20261122-2@swim-time
-DTSTAMP:20261122T210133Z
-DTSTART;TZID=Europe/Madrid:20261122T150000
-DTEND;TZID=Europe/Madrid:20261122T160000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Salburua: on a typical Sunday there are about 7 people at 
- this time (capacity 180). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_723d698f_14d333feed3__7f12
-LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
- 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Salburua":geo:42.84395,-2.65129
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:salburua-20261122-3@swim-time
-DTSTAMP:20261122T210133Z
-DTSTART;TZID=Europe/Madrid:20261122T203000
-DTEND;TZID=Europe/Madrid:20261122T213000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Salburua: on a typical Sunday there are about 10 people at
-  this time (capacity 180). It is the #3 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_723d698f_14d333feed3__7f12
-LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
- 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Salburua":geo:42.84395,-2.65129
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:salburua-20261123-1@swim-time
 DTSTAMP:20261123T210130Z
 DTSTART;TZID=Europe/Madrid:20261123T140000
@@ -1595,12 +1541,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261221-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261221T130000
 DTEND;TZID=Europe/Madrid:20261221T170000
 SUMMARY:Pool (Quiet 13:00–17:00)
 DESCRIPTION:C.C. Salburua: on a typical Monday there are about 11 people (c
- apacity 180). The quietest hour is 14:00–15:00\, with about 7. It is the
+ apacity 180). The quietest hour is 14:00–15:00\, with about 6. It is the
   quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_723d698f_14d333feed3__7f12
@@ -1614,7 +1560,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261222-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261222T133000
 DTEND;TZID=Europe/Madrid:20261222T170000
 SUMMARY:Pool (Quiet 13:30–17:00)
@@ -1633,7 +1579,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261222-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261222T120000
 DTEND;TZID=Europe/Madrid:20261222T130000
 SUMMARY:Pool (Quiet 12:00–13:00)
@@ -1651,7 +1597,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261223-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261223T130000
 DTEND;TZID=Europe/Madrid:20261223T170000
 SUMMARY:Pool (Quiet 13:00–17:00)
@@ -1670,7 +1616,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261224-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261224T113000
 DTEND;TZID=Europe/Madrid:20261224T143000
 SUMMARY:Pool (Quiet 11:30–14:30)
@@ -1689,7 +1635,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261226-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261226T193000
 DTEND;TZID=Europe/Madrid:20261226T213000
 SUMMARY:Pool (Quiet 19:30–21:30)
@@ -1708,7 +1654,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261226-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261226T080000
 DTEND;TZID=Europe/Madrid:20261226T090000
 SUMMARY:Pool (Quiet 08:00–09:00)
@@ -1726,12 +1672,67 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261226-3@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261226T150000
 DTEND;TZID=Europe/Madrid:20261226T170000
 SUMMARY:Pool (Quiet 15:00–17:00)
 DESCRIPTION:C.C. Salburua: on a typical Saturday there are about 10 people 
  (capacity 180).
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_723d698f_14d333feed3__7f12
+LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
+ 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
+ "C.C. Salburua":geo:42.84395,-2.65129
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:salburua-20261227-1@swim-time
+DTSTAMP:20261221T210112Z
+DTSTART;TZID=Europe/Madrid:20261227T143000
+DTEND;TZID=Europe/Madrid:20261227T170000
+SUMMARY:Pool (Quiet 14:30–17:00)
+DESCRIPTION:C.C. Salburua: on a typical Sunday there are about 8 people (ca
+ pacity 180). The quietest hour is 15:00–16:00\, with about 6. It is the 
+ quietest time of the day.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_723d698f_14d333feed3__7f12
+LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
+ 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
+ "C.C. Salburua":geo:42.84395,-2.65129
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:salburua-20261227-2@swim-time
+DTSTAMP:20261221T210112Z
+DTSTART;TZID=Europe/Madrid:20261227T080000
+DTEND;TZID=Europe/Madrid:20261227T093000
+SUMMARY:Pool (Quiet 08:00–09:30)
+DESCRIPTION:C.C. Salburua: on a typical Sunday there are about 7 people (ca
+ pacity 180). The quietest hour is 08:00–09:00\, with about 6.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_723d698f_14d333feed3__7f12
+LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
+ 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
+ "C.C. Salburua":geo:42.84395,-2.65129
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:salburua-20261227-3@swim-time
+DTSTAMP:20261221T210112Z
+DTSTART;TZID=Europe/Madrid:20261227T203000
+DTEND;TZID=Europe/Madrid:20261227T213000
+SUMMARY:Pool (Quiet 20:30–21:30)
+DESCRIPTION:C.C. Salburua: on a typical Sunday there are about 9 people (ca
+ pacity 180).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_723d698f_14d333feed3__7f12
 LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz

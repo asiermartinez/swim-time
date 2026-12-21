@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hegoalde-20261122-1@swim-time
-DTSTAMP:20261122T210133Z
-DTSTART;TZID=Europe/Madrid:20261122T150000
-DTEND;TZID=Europe/Madrid:20261122T160000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Hegoalde: on a typical Sunday there are about 6 people at 
- this time (capacity 145). It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_8_4_3
-LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Alberto Schommer, 10
- , 01006 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITL
- E="C.C. Hegoalde":geo:42.83659,-2.66686
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hegoalde-20261122-2@swim-time
-DTSTAMP:20261122T210133Z
-DTSTART;TZID=Europe/Madrid:20261122T170000
-DTEND;TZID=Europe/Madrid:20261122T180000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Hegoalde: on a typical Sunday there are about 8 people at 
- this time (capacity 145). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_8_4_3
-LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Alberto Schommer, 10
- , 01006 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITL
- E="C.C. Hegoalde":geo:42.83659,-2.66686
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hegoalde-20261122-3@swim-time
-DTSTAMP:20261122T210133Z
-DTSTART;TZID=Europe/Madrid:20261122T080000
-DTEND;TZID=Europe/Madrid:20261122T090000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Hegoalde: on a typical Sunday there are about 9 people at 
- this time (capacity 145). It is the #3 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_8_4_3
-LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Alberto Schommer, 10
- , 01006 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITL
- E="C.C. Hegoalde":geo:42.83659,-2.66686
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hegoalde-20261123-1@swim-time
 DTSTAMP:20261123T210130Z
 DTSTART;TZID=Europe/Madrid:20261123T143000
@@ -1559,13 +1505,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261221-1@swim-time
-DTSTAMP:20261220T210133Z
-DTSTART;TZID=Europe/Madrid:20261221T130000
+DTSTAMP:20261221T210112Z
+DTSTART;TZID=Europe/Madrid:20261221T133000
 DTEND;TZID=Europe/Madrid:20261221T160000
-SUMMARY:Pool (Quiet 13:00–16:00)
-DESCRIPTION:C.C. Hegoalde: on a typical Monday there are about 14 people (c
- apacity 145). The quietest hour is 14:30–15:30\, with about 9. It is the
-  quietest time of the day.
+SUMMARY:Pool (Quiet 13:30–16:00)
+DESCRIPTION:C.C. Hegoalde: on a typical Monday there are about 13 people (c
+ apacity 145). The quietest hour is 14:30–15:30\, with about 10. It is th
+ e quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_8_4_3
 LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
@@ -1578,12 +1524,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261221-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261221T080000
-DTEND;TZID=Europe/Madrid:20261221T093000
-SUMMARY:Pool (Quiet 08:00–09:30)
-DESCRIPTION:C.C. Hegoalde: on a typical Monday there are about 16 people (c
- apacity 145). The quietest hour is 08:00–09:00\, with about 14.
+DTEND;TZID=Europe/Madrid:20261221T100000
+SUMMARY:Pool (Quiet 08:00–10:00)
+DESCRIPTION:C.C. Hegoalde: on a typical Monday there are about 15 people (c
+ apacity 145). The quietest hour is 08:00–09:00\, with about 13.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_8_4_3
 LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
@@ -1596,7 +1542,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261222-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261222T130000
 DTEND;TZID=Europe/Madrid:20261222T163000
 SUMMARY:Pool (Quiet 13:00–16:30)
@@ -1615,7 +1561,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261222-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261222T080000
 DTEND;TZID=Europe/Madrid:20261222T090000
 SUMMARY:Pool (Quiet 08:00–09:00)
@@ -1633,7 +1579,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261223-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261223T130000
 DTEND;TZID=Europe/Madrid:20261223T160000
 SUMMARY:Pool (Quiet 13:00–16:00)
@@ -1652,7 +1598,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261223-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261223T080000
 DTEND;TZID=Europe/Madrid:20261223T093000
 SUMMARY:Pool (Quiet 08:00–09:30)
@@ -1670,7 +1616,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261224-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261224T120000
 DTEND;TZID=Europe/Madrid:20261224T143000
 SUMMARY:Pool (Quiet 12:00–14:30)
@@ -1689,7 +1635,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261224-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261224T080000
 DTEND;TZID=Europe/Madrid:20261224T090000
 SUMMARY:Pool (Quiet 08:00–09:00)
@@ -1707,13 +1653,32 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261226-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261226T150000
 DTEND;TZID=Europe/Madrid:20261226T190000
 SUMMARY:Pool (Quiet 15:00–19:00)
 DESCRIPTION:C.C. Hegoalde: on a typical Saturday there are about 6 people (
  capacity 145). The quietest hour is 16:00–17:00\, with about 4. It is th
  e quietest time of the day.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_1_8_4_3
+LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Alberto Schommer, 10
+ , 01006 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITL
+ E="C.C. Hegoalde":geo:42.83659,-2.66686
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hegoalde-20261227-1@swim-time
+DTSTAMP:20261221T210112Z
+DTSTART;TZID=Europe/Madrid:20261227T140000
+DTEND;TZID=Europe/Madrid:20261227T180000
+SUMMARY:Pool (Quiet 14:00–18:00)
+DESCRIPTION:C.C. Hegoalde: on a typical Sunday there are about 6 people (ca
+ pacity 145). The quietest hour is 14:30–15:30\, with about 5. It is the 
+ quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_8_4_3
 LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz

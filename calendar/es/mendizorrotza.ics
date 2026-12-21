@@ -27,63 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mendizorrotza-20261122-1@swim-time
-DTSTAMP:20261122T210133Z
-DTSTART;TZID=Europe/Madrid:20261122T080000
-DTEND;TZID=Europe/Madrid:20261122T090000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.D. Mendizorrotza: un domingo típico hay unas 24 personas en 
- esta hora. Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_5a9799f5_12dc5ee1ab6__7fbf
-LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
- a-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
- n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
- TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mendizorrotza-20261122-2@swim-time
-DTSTAMP:20261122T210133Z
-DTSTART;TZID=Europe/Madrid:20261122T153000
-DTEND;TZID=Europe/Madrid:20261122T163000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.D. Mendizorrotza: un domingo típico hay unas 47 personas en 
- esta hora. Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_5a9799f5_12dc5ee1ab6__7fbf
-LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
- a-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
- n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
- TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mendizorrotza-20261122-3@swim-time
-DTSTAMP:20261122T210133Z
-DTSTART;TZID=Europe/Madrid:20261122T203000
-DTEND;TZID=Europe/Madrid:20261122T213000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.D. Mendizorrotza: un domingo típico hay unas 55 personas en 
- esta hora. Es la 3ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_5a9799f5_12dc5ee1ab6__7fbf
-LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
- a-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
- n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
- TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mendizorrotza-20261123-1@swim-time
 DTSTAMP:20261123T210130Z
 DTSTART;TZID=Europe/Madrid:20261123T060000
@@ -1681,12 +1624,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261221-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261221T060000
 DTEND;TZID=Europe/Madrid:20261221T090000
 SUMMARY:Piscina (Tranquila 06:00–09:00)
-DESCRIPTION:C.D. Mendizorrotza: un lunes típico hay unas 42 personas. La h
- ora más tranquila es 06:00–07:00\, con unas 26. Es el momento más tran
+DESCRIPTION:C.D. Mendizorrotza: un lunes típico hay unas 40 personas. La h
+ ora más tranquila es 06:00–07:00\, con unas 24. Es el momento más tran
  quilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_5a9799f5_12dc5ee1ab6__7fbf
@@ -1701,12 +1644,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261221-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261221T133000
 DTEND;TZID=Europe/Madrid:20261221T153000
 SUMMARY:Piscina (Tranquila 13:30–15:30)
-DESCRIPTION:C.D. Mendizorrotza: un lunes típico hay unas 52 personas. La h
- ora más tranquila es 14:30–15:30\, con unas 46.
+DESCRIPTION:C.D. Mendizorrotza: un lunes típico hay unas 51 personas. La h
+ ora más tranquila es 14:30–15:30\, con unas 44.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_5a9799f5_12dc5ee1ab6__7fbf
 LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
@@ -1720,7 +1663,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261222-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261222T060000
 DTEND;TZID=Europe/Madrid:20261222T090000
 SUMMARY:Piscina (Tranquila 06:00–09:00)
@@ -1740,7 +1683,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261222-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261222T133000
 DTEND;TZID=Europe/Madrid:20261222T153000
 SUMMARY:Piscina (Tranquila 13:30–15:30)
@@ -1759,7 +1702,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261223-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261223T060000
 DTEND;TZID=Europe/Madrid:20261223T090000
 SUMMARY:Piscina (Tranquila 06:00–09:00)
@@ -1779,7 +1722,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261223-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261223T140000
 DTEND;TZID=Europe/Madrid:20261223T160000
 SUMMARY:Piscina (Tranquila 14:00–16:00)
@@ -1798,7 +1741,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261224-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261224T060000
 DTEND;TZID=Europe/Madrid:20261224T090000
 SUMMARY:Piscina (Tranquila 06:00–09:00)
@@ -1818,7 +1761,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261226-1@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261226T143000
 DTEND;TZID=Europe/Madrid:20261226T170000
 SUMMARY:Piscina (Tranquila 14:30–17:00)
@@ -1838,12 +1781,69 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mendizorrotza-20261226-2@swim-time
-DTSTAMP:20261220T210133Z
+DTSTAMP:20261221T210112Z
 DTSTART;TZID=Europe/Madrid:20261226T193000
 DTEND;TZID=Europe/Madrid:20261226T213000
 SUMMARY:Piscina (Tranquila 19:30–21:30)
 DESCRIPTION:C.D. Mendizorrotza: un sábado típico hay unas 51 personas. La
   hora más tranquila es 20:30–21:30\, con unas 44.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_5a9799f5_12dc5ee1ab6__7fbf
+LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
+ a-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
+ n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
+ TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mendizorrotza-20261227-1@swim-time
+DTSTAMP:20261221T210112Z
+DTSTART;TZID=Europe/Madrid:20261227T080000
+DTEND;TZID=Europe/Madrid:20261227T093000
+SUMMARY:Piscina (Tranquila 08:00–09:30)
+DESCRIPTION:C.D. Mendizorrotza: un domingo típico hay unas 33 personas. La
+  hora más tranquila es 08:00–09:00\, con unas 24. Es el momento más tr
+ anquilo del día.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_5a9799f5_12dc5ee1ab6__7fbf
+LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
+ a-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
+ n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
+ TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mendizorrotza-20261227-2@swim-time
+DTSTAMP:20261221T210112Z
+DTSTART;TZID=Europe/Madrid:20261227T143000
+DTEND;TZID=Europe/Madrid:20261227T170000
+SUMMARY:Piscina (Tranquila 14:30–17:00)
+DESCRIPTION:C.D. Mendizorrotza: un domingo típico hay unas 50 personas. La
+  hora más tranquila es 15:30–16:30\, con unas 40.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_5a9799f5_12dc5ee1ab6__7fbf
+LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
+ a-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle José Luis Compañó
+ n, 1, 01007 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-
+ TITLE="C.D. Mendizorrotza":geo:42.83777,-2.68518
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mendizorrotza-20261227-3@swim-time
+DTSTAMP:20261221T210112Z
+DTSTART;TZID=Europe/Madrid:20261227T203000
+DTEND;TZID=Europe/Madrid:20261227T213000
+SUMMARY:Piscina (Tranquila 20:30–21:30)
+DESCRIPTION:C.D. Mendizorrotza: un domingo típico hay unas 58 personas.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_5a9799f5_12dc5ee1ab6__7fbf
 LOCATION:C.D. Mendizorrotza\nCalle José Luis Compañón\, 1\, 01007 Vitori
