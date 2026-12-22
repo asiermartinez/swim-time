@@ -86,4 +86,4 @@ The Olympic pool is set up as 50 metres (10 lanes) on Fridays from 15:00 to 21:3
 
 Closed for building works since 23 June 2025, until further notice.
 
-<sub>Updated 21/12/2026 22:01 · Sampled every 15 min during opening hours</sub>
+<sub>Updated 22/12/2026 22:01 · Sampled every 15 min during opening hours</sub>

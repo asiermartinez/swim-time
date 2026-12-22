@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:san-andres-20261123-1@swim-time
-DTSTAMP:20261123T210130Z
-DTSTART;TZID=Europe/Madrid:20261123T143000
-DTEND;TZID=Europe/Madrid:20261123T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:Pol. San Andrés: on a typical Monday there are about 24 people
-  at this time (capacity 180). It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_2_1
-LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
- San Andrés":geo:42.85535,-2.68372
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:san-andres-20261123-2@swim-time
-DTSTAMP:20261123T210130Z
-DTSTART;TZID=Europe/Madrid:20261123T100000
-DTEND;TZID=Europe/Madrid:20261123T110000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:Pol. San Andrés: on a typical Monday there are about 28 people
-  at this time (capacity 180). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_2_1
-LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
- San Andrés":geo:42.85535,-2.68372
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:san-andres-20261123-3@swim-time
-DTSTAMP:20261123T210130Z
-DTSTART;TZID=Europe/Madrid:20261123T123000
-DTEND;TZID=Europe/Madrid:20261123T133000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:Pol. San Andrés: on a typical Monday there are about 34 people
-  at this time (capacity 180). It is the #3 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_2_1
-LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
- San Andrés":geo:42.85535,-2.68372
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:san-andres-20261124-1@swim-time
 DTSTAMP:20261124T210149Z
 DTSTART;TZID=Europe/Madrid:20261124T150000
@@ -1560,12 +1506,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261222-1@swim-time
-DTSTAMP:20261221T210112Z
+DTSTAMP:20261222T210117Z
 DTSTART;TZID=Europe/Madrid:20261222T093000
 DTEND;TZID=Europe/Madrid:20261222T110000
 SUMMARY:Pool (Quiet 09:30–11:00)
-DESCRIPTION:Pol. San Andrés: on a typical Tuesday there are about 24 peopl
- e (capacity 180). It is the quietest time of the day.
+DESCRIPTION:Pol. San Andrés: on a typical Tuesday there are about 23 peopl
+ e (capacity 180). The quietest hour is 10:00–11:00\, with about 22. It i
+ s the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_2_1
 LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
@@ -1578,12 +1525,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261222-2@swim-time
-DTSTAMP:20261221T210112Z
-DTSTART;TZID=Europe/Madrid:20261222T130000
+DTSTAMP:20261222T210117Z
+DTSTART;TZID=Europe/Madrid:20261222T133000
 DTEND;TZID=Europe/Madrid:20261222T163000
-SUMMARY:Pool (Quiet 13:00–16:30)
-DESCRIPTION:Pol. San Andrés: on a typical Tuesday there are about 26 peopl
- e (capacity 180). The quietest hour is 15:00–16:00\, with about 24.
+SUMMARY:Pool (Quiet 13:30–16:30)
+DESCRIPTION:Pol. San Andrés: on a typical Tuesday there are about 24 peopl
+ e (capacity 180). The quietest hour is 15:00–16:00\, with about 22.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_2_1
 LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
@@ -1596,7 +1543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261223-1@swim-time
-DTSTAMP:20261221T210112Z
+DTSTAMP:20261222T210117Z
 DTSTART;TZID=Europe/Madrid:20261223T093000
 DTEND;TZID=Europe/Madrid:20261223T120000
 SUMMARY:Pool (Quiet 09:30–12:00)
@@ -1615,7 +1562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261223-2@swim-time
-DTSTAMP:20261221T210112Z
+DTSTAMP:20261222T210117Z
 DTSTART;TZID=Europe/Madrid:20261223T143000
 DTEND;TZID=Europe/Madrid:20261223T163000
 SUMMARY:Pool (Quiet 14:30–16:30)
@@ -1633,7 +1580,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261224-1@swim-time
-DTSTAMP:20261221T210112Z
+DTSTAMP:20261222T210117Z
 DTSTART;TZID=Europe/Madrid:20261224T123000
 DTEND;TZID=Europe/Madrid:20261224T143000
 SUMMARY:Pool (Quiet 12:30–14:30)
@@ -1652,7 +1599,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261224-2@swim-time
-DTSTAMP:20261221T210112Z
+DTSTAMP:20261222T210117Z
 DTSTART;TZID=Europe/Madrid:20261224T100000
 DTEND;TZID=Europe/Madrid:20261224T110000
 SUMMARY:Pool (Quiet 10:00–11:00)
@@ -1670,7 +1617,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261226-1@swim-time
-DTSTAMP:20261221T210112Z
+DTSTAMP:20261222T210117Z
 DTSTART;TZID=Europe/Madrid:20261226T080000
 DTEND;TZID=Europe/Madrid:20261226T103000
 SUMMARY:Pool (Quiet 08:00–10:30)
@@ -1689,7 +1636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261226-2@swim-time
-DTSTAMP:20261221T210112Z
+DTSTAMP:20261222T210117Z
 DTSTART;TZID=Europe/Madrid:20261226T143000
 DTEND;TZID=Europe/Madrid:20261226T163000
 SUMMARY:Pool (Quiet 14:30–16:30)
@@ -1707,7 +1654,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261227-1@swim-time
-DTSTAMP:20261221T210112Z
+DTSTAMP:20261222T210117Z
 DTSTART;TZID=Europe/Madrid:20261227T090000
 DTEND;TZID=Europe/Madrid:20261227T113000
 SUMMARY:Pool (Quiet 09:00–11:30)
@@ -1726,12 +1673,49 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:san-andres-20261227-2@swim-time
-DTSTAMP:20261221T210112Z
+DTSTAMP:20261222T210117Z
 DTSTART;TZID=Europe/Madrid:20261227T153000
 DTEND;TZID=Europe/Madrid:20261227T173000
 SUMMARY:Pool (Quiet 15:30–17:30)
 DESCRIPTION:Pol. San Andrés: on a typical Sunday there are about 18 people
   (capacity 180). The quietest hour is 16:00–17:00\, with about 16.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_8_3_2_1
+LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
+ Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
+ San Andrés":geo:42.85535,-2.68372
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:san-andres-20261228-1@swim-time
+DTSTAMP:20261222T210117Z
+DTSTART;TZID=Europe/Madrid:20261228T133000
+DTEND;TZID=Europe/Madrid:20261228T163000
+SUMMARY:Pool (Quiet 13:30–16:30)
+DESCRIPTION:Pol. San Andrés: on a typical Monday there are about 26 people
+  (capacity 180). The quietest hour is 14:00–15:00\, with about 24. It is
+  the quietest time of the day.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_8_3_2_1
+LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Argentina, 7, 01009 
+ Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol. 
+ San Andrés":geo:42.85535,-2.68372
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:san-andres-20261228-2@swim-time
+DTSTAMP:20261222T210117Z
+DTSTART;TZID=Europe/Madrid:20261228T100000
+DTEND;TZID=Europe/Madrid:20261228T113000
+SUMMARY:Pool (Quiet 10:00–11:30)
+DESCRIPTION:Pol. San Andrés: on a typical Monday there are about 28 people
+  (capacity 180). The quietest hour is 10:00–11:00\, with about 26.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_2_1
 LOCATION:Pol. San Andrés\nCalle Argentina\, 7\, 01009 Vitoria-Gasteiz
