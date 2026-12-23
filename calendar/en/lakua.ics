@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:lakua-20261124-1@swim-time
-DTSTAMP:20261124T210149Z
-DTSTART;TZID=Europe/Madrid:20261124T143000
-DTEND;TZID=Europe/Madrid:20261124T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Lakua: on a typical Tuesday there are about 12 people at t
- his time (capacity 187). It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_6_4_1
-LOCATION:C.C. Lakua\nSenda de los Echanove\, 2\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Senda de los Echanove, 2, 
- 01010 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Lakua":geo:42.85599,-2.69537
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lakua-20261124-2@swim-time
-DTSTAMP:20261124T210149Z
-DTSTART;TZID=Europe/Madrid:20261124T080000
-DTEND;TZID=Europe/Madrid:20261124T090000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Lakua: on a typical Tuesday there are about 15 people at t
- his time (capacity 187). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_6_4_1
-LOCATION:C.C. Lakua\nSenda de los Echanove\, 2\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Senda de los Echanove, 2, 
- 01010 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Lakua":geo:42.85599,-2.69537
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lakua-20261124-3@swim-time
-DTSTAMP:20261124T210149Z
-DTSTART;TZID=Europe/Madrid:20261124T123000
-DTEND;TZID=Europe/Madrid:20261124T133000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Lakua: on a typical Tuesday there are about 26 people at t
- his time (capacity 187). It is the #3 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_6_4_1
-LOCATION:C.C. Lakua\nSenda de los Echanove\, 2\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Senda de los Echanove, 2, 
- 01010 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Lakua":geo:42.85599,-2.69537
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lakua-20261125-1@swim-time
 DTSTAMP:20261125T210146Z
 DTSTART;TZID=Europe/Madrid:20261125T140000
@@ -1507,12 +1453,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261223-1@swim-time
-DTSTAMP:20261222T210117Z
-DTSTART;TZID=Europe/Madrid:20261223T130000
+DTSTAMP:20261223T210115Z
+DTSTART;TZID=Europe/Madrid:20261223T123000
 DTEND;TZID=Europe/Madrid:20261223T160000
-SUMMARY:Pool (Quiet 13:00–16:00)
-DESCRIPTION:C.C. Lakua: on a typical Wednesday there are about 19 people (c
- apacity 187). The quietest hour is 14:00–15:00\, with about 14. It is th
+SUMMARY:Pool (Quiet 12:30–16:00)
+DESCRIPTION:C.C. Lakua: on a typical Wednesday there are about 18 people (c
+ apacity 187). The quietest hour is 14:00–15:00\, with about 13. It is th
  e quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_6_4_1
@@ -1526,29 +1472,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261223-2@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261223T203000
 DTEND;TZID=Europe/Madrid:20261223T213000
 SUMMARY:Pool (Quiet 20:30–21:30)
-DESCRIPTION:C.C. Lakua: on a typical Wednesday there are about 22 people (c
- apacity 187).
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_6_4_1
-LOCATION:C.C. Lakua\nSenda de los Echanove\, 2\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Senda de los Echanove, 2, 
- 01010 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Lakua":geo:42.85599,-2.69537
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lakua-20261223-3@swim-time
-DTSTAMP:20261222T210117Z
-DTSTART;TZID=Europe/Madrid:20261223T080000
-DTEND;TZID=Europe/Madrid:20261223T090000
-SUMMARY:Pool (Quiet 08:00–09:00)
-DESCRIPTION:C.C. Lakua: on a typical Wednesday there are about 24 people (c
+DESCRIPTION:C.C. Lakua: on a typical Wednesday there are about 20 people (c
  apacity 187).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_6_4_1
@@ -1562,7 +1490,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261224-1@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261224T133000
 DTEND;TZID=Europe/Madrid:20261224T143000
 SUMMARY:Pool (Quiet 13:30–14:30)
@@ -1580,7 +1508,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261224-2@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261224T080000
 DTEND;TZID=Europe/Madrid:20261224T100000
 SUMMARY:Pool (Quiet 08:00–10:00)
@@ -1598,7 +1526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261226-1@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261226T093000
 DTEND;TZID=Europe/Madrid:20261226T120000
 SUMMARY:Pool (Quiet 09:30–12:00)
@@ -1617,7 +1545,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261226-2@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261226T123000
 DTEND;TZID=Europe/Madrid:20261226T140000
 SUMMARY:Pool (Quiet 12:30–14:00)
@@ -1635,7 +1563,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261226-3@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261226T200000
 DTEND;TZID=Europe/Madrid:20261226T213000
 SUMMARY:Pool (Quiet 20:00–21:30)
@@ -1653,7 +1581,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261226-4@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261226T153000
 DTEND;TZID=Europe/Madrid:20261226T163000
 SUMMARY:Pool (Quiet 15:30–16:30)
@@ -1671,7 +1599,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261227-1@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261227T133000
 DTEND;TZID=Europe/Madrid:20261227T173000
 SUMMARY:Pool (Quiet 13:30–17:30)
@@ -1690,13 +1618,50 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lakua-20261228-1@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261228T123000
 DTEND;TZID=Europe/Madrid:20261228T163000
 SUMMARY:Pool (Quiet 12:30–16:30)
 DESCRIPTION:C.C. Lakua: on a typical Monday there are about 18 people (capa
  city 187). The quietest hour is 14:00–15:00\, with about 12. It is the q
  uietest time of the day.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_1_6_4_1
+LOCATION:C.C. Lakua\nSenda de los Echanove\, 2\, 01010 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Senda de los Echanove, 2, 
+ 01010 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
+ "C.C. Lakua":geo:42.85599,-2.69537
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lakua-20261229-1@swim-time
+DTSTAMP:20261223T210115Z
+DTSTART;TZID=Europe/Madrid:20261229T133000
+DTEND;TZID=Europe/Madrid:20261229T163000
+SUMMARY:Pool (Quiet 13:30–16:30)
+DESCRIPTION:C.C. Lakua: on a typical Tuesday there are about 14 people (cap
+ acity 187). The quietest hour is 14:30–15:30\, with about 10. It is the 
+ quietest time of the day.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_1_6_4_1
+LOCATION:C.C. Lakua\nSenda de los Echanove\, 2\, 01010 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Senda de los Echanove, 2, 
+ 01010 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
+ "C.C. Lakua":geo:42.85599,-2.69537
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lakua-20261229-2@swim-time
+DTSTAMP:20261223T210115Z
+DTSTART;TZID=Europe/Madrid:20261229T080000
+DTEND;TZID=Europe/Madrid:20261229T093000
+SUMMARY:Pool (Quiet 08:00–09:30)
+DESCRIPTION:C.C. Lakua: on a typical Tuesday there are about 15 people (cap
+ acity 187). The quietest hour is 08:00–09:00\, with about 14.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_6_4_1
 LOCATION:C.C. Lakua\nSenda de los Echanove\, 2\, 01010 Vitoria-Gasteiz

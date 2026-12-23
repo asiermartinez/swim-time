@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:iparralde-20261124-1@swim-time
-DTSTAMP:20261124T210149Z
-DTSTART;TZID=Europe/Madrid:20261124T143000
-DTEND;TZID=Europe/Madrid:20261124T153000
-SUMMARY:Pool (Quiet hour #1)
-DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 18 people 
- at this time (capacity 182). It is the #1 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_9_4_3
-LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
- Iparralde":geo:42.85507,-2.66751
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:iparralde-20261124-2@swim-time
-DTSTAMP:20261124T210149Z
-DTSTART;TZID=Europe/Madrid:20261124T100000
-DTEND;TZID=Europe/Madrid:20261124T110000
-SUMMARY:Pool (Quiet hour #2)
-DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 21 people 
- at this time (capacity 182). It is the #2 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_9_4_3
-LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
- Iparralde":geo:42.85507,-2.66751
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:iparralde-20261124-3@swim-time
-DTSTAMP:20261124T210149Z
-DTSTART;TZID=Europe/Madrid:20261124T080000
-DTEND;TZID=Europe/Madrid:20261124T090000
-SUMMARY:Pool (Quiet hour #3)
-DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 24 people 
- at this time (capacity 182). It is the #3 quietest hour of the day.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_9_4_3
-LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
- Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
- Iparralde":geo:42.85507,-2.66751
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:iparralde-20261125-1@swim-time
 DTSTAMP:20261125T210146Z
 DTSTART;TZID=Europe/Madrid:20261125T140000
@@ -1525,12 +1471,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261223-1@swim-time
-DTSTAMP:20261222T210117Z
-DTSTART;TZID=Europe/Madrid:20261223T133000
+DTSTAMP:20261223T210115Z
+DTSTART;TZID=Europe/Madrid:20261223T140000
 DTEND;TZID=Europe/Madrid:20261223T163000
-SUMMARY:Pool (Quiet 13:30–16:30)
+SUMMARY:Pool (Quiet 14:00–16:30)
 DESCRIPTION:C.C. Iparralde: on a typical Wednesday there are about 17 peopl
- e (capacity 182). The quietest hour is 14:30–15:30\, with about 16. It i
+ e (capacity 182). The quietest hour is 15:00–16:00\, with about 15. It i
  s the quietest time of the day.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
@@ -1544,12 +1490,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261223-2@swim-time
-DTSTAMP:20261222T210117Z
-DTSTART;TZID=Europe/Madrid:20261223T110000
+DTSTAMP:20261223T210115Z
+DTSTART;TZID=Europe/Madrid:20261223T100000
 DTEND;TZID=Europe/Madrid:20261223T123000
-SUMMARY:Pool (Quiet 11:00–12:30)
-DESCRIPTION:C.C. Iparralde: on a typical Wednesday there are about 20 peopl
- e (capacity 182). The quietest hour is 11:30–12:30\, with about 19.
+SUMMARY:Pool (Quiet 10:00–12:30)
+DESCRIPTION:C.C. Iparralde: on a typical Wednesday there are about 18 peopl
+ e (capacity 182).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
@@ -1562,7 +1508,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261224-1@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261224T133000
 DTEND;TZID=Europe/Madrid:20261224T143000
 SUMMARY:Pool (Quiet 13:30–14:30)
@@ -1580,7 +1526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261224-2@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261224T100000
 DTEND;TZID=Europe/Madrid:20261224T113000
 SUMMARY:Pool (Quiet 10:00–11:30)
@@ -1598,7 +1544,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261224-3@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261224T080000
 DTEND;TZID=Europe/Madrid:20261224T090000
 SUMMARY:Pool (Quiet 08:00–09:00)
@@ -1616,7 +1562,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261226-1@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261226T200000
 DTEND;TZID=Europe/Madrid:20261226T213000
 SUMMARY:Pool (Quiet 20:00–21:30)
@@ -1635,7 +1581,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261226-2@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261226T143000
 DTEND;TZID=Europe/Madrid:20261226T163000
 SUMMARY:Pool (Quiet 14:30–16:30)
@@ -1653,7 +1599,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261226-3@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261226T170000
 DTEND;TZID=Europe/Madrid:20261226T183000
 SUMMARY:Pool (Quiet 17:00–18:30)
@@ -1671,7 +1617,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261227-1@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261227T140000
 DTEND;TZID=Europe/Madrid:20261227T183000
 SUMMARY:Pool (Quiet 14:00–18:30)
@@ -1690,7 +1636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261228-1@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261228T133000
 DTEND;TZID=Europe/Madrid:20261228T163000
 SUMMARY:Pool (Quiet 13:30–16:30)
@@ -1709,12 +1655,49 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:iparralde-20261228-2@swim-time
-DTSTAMP:20261222T210117Z
+DTSTAMP:20261223T210115Z
 DTSTART;TZID=Europe/Madrid:20261228T103000
 DTEND;TZID=Europe/Madrid:20261228T120000
 SUMMARY:Pool (Quiet 10:30–12:00)
 DESCRIPTION:C.C. Iparralde: on a typical Monday there are about 18 people (
  capacity 182).
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_1_9_4_3
+LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
+ Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
+ Iparralde":geo:42.85507,-2.66751
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iparralde-20261229-1@swim-time
+DTSTAMP:20261223T210115Z
+DTSTART;TZID=Europe/Madrid:20261229T133000
+DTEND;TZID=Europe/Madrid:20261229T160000
+SUMMARY:Pool (Quiet 13:30–16:00)
+DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 21 people 
+ (capacity 182). The quietest hour is 14:30–15:30\, with about 19. It is 
+ the quietest time of the day.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_1_9_4_3
+LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaza Zuberoa, s/n, 01002 
+ Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C. 
+ Iparralde":geo:42.85507,-2.66751
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:iparralde-20261229-2@swim-time
+DTSTAMP:20261223T210115Z
+DTSTART;TZID=Europe/Madrid:20261229T093000
+DTEND;TZID=Europe/Madrid:20261229T113000
+SUMMARY:Pool (Quiet 09:30–11:30)
+DESCRIPTION:C.C. Iparralde: on a typical Tuesday there are about 22 people 
+ (capacity 182).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_9_4_3
 LOCATION:C.C. Iparralde\nPlaza Zuberoa\, s/n\, 01002 Vitoria-Gasteiz
