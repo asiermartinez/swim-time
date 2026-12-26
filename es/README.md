@@ -86,4 +86,4 @@ La piscina olímpica se configura en 50 metros (10 calles) los viernes de 15:00 
 
 Cerrada por obras desde el 23 de junio de 2025, hasta nuevo aviso.
 
-<sub>Actualizado el 25/12/2026 22:01 · Muestreo cada 15 min en horario de apertura</sub>
+<sub>Actualizado el 26/12/2026 22:01 · Muestreo cada 15 min en horario de apertura</sub>
