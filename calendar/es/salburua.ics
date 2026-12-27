@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:salburua-20261128-1@swim-time
-DTSTAMP:20261128T210114Z
-DTSTART;TZID=Europe/Madrid:20261128T080000
-DTEND;TZID=Europe/Madrid:20261128T090000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Salburua: un sábado típico hay unas 8 personas en esta h
- ora (aforo 180). Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_723d698f_14d333feed3__7f12
-LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
- 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Salburua":geo:42.84395,-2.65129
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:salburua-20261128-2@swim-time
-DTSTAMP:20261128T210114Z
-DTSTART;TZID=Europe/Madrid:20261128T203000
-DTEND;TZID=Europe/Madrid:20261128T213000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Salburua: un sábado típico hay unas 9 personas en esta h
- ora (aforo 180). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_723d698f_14d333feed3__7f12
-LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
- 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Salburua":geo:42.84395,-2.65129
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:salburua-20261128-3@swim-time
-DTSTAMP:20261128T210114Z
-DTSTART;TZID=Europe/Madrid:20261128T153000
-DTEND;TZID=Europe/Madrid:20261128T163000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Salburua: un sábado típico hay unas 10 personas en esta 
- hora (aforo 180). Es la 3ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u_723d698f_14d333feed3__7f12
-LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
- 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
- "C.C. Salburua":geo:42.84395,-2.65129
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:salburua-20261129-1@swim-time
 DTSTAMP:20261129T210133Z
 DTSTART;TZID=Europe/Madrid:20261129T080000
@@ -1473,12 +1419,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261227-1@swim-time
-DTSTAMP:20261226T210119Z
-DTSTART;TZID=Europe/Madrid:20261227T143000
-DTEND;TZID=Europe/Madrid:20261227T170000
-SUMMARY:Piscina (Tranquila 14:30–17:00)
-DESCRIPTION:C.C. Salburua: un domingo típico hay unas 8 personas (aforo 18
- 0). La hora más tranquila es 15:00–16:00\, con unas 6. Es el momento m
+DTSTAMP:20261227T210113Z
+DTSTART;TZID=Europe/Madrid:20261227T080000
+DTEND;TZID=Europe/Madrid:20261227T093000
+SUMMARY:Piscina (Tranquila 08:00–09:30)
+DESCRIPTION:C.C. Salburua: un domingo típico hay unas 7 personas (aforo 18
+ 0). La hora más tranquila es 08:00–09:00\, con unas 5. Es el momento m
  ás tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_723d698f_14d333feed3__7f12
@@ -1492,12 +1438,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261227-2@swim-time
-DTSTAMP:20261226T210119Z
-DTSTART;TZID=Europe/Madrid:20261227T080000
-DTEND;TZID=Europe/Madrid:20261227T093000
-SUMMARY:Piscina (Tranquila 08:00–09:30)
+DTSTAMP:20261227T210113Z
+DTSTART;TZID=Europe/Madrid:20261227T143000
+DTEND;TZID=Europe/Madrid:20261227T170000
+SUMMARY:Piscina (Tranquila 14:30–17:00)
 DESCRIPTION:C.C. Salburua: un domingo típico hay unas 7 personas (aforo 18
- 0). La hora más tranquila es 08:00–09:00\, con unas 6.
+ 0). La hora más tranquila es 15:00–16:00\, con unas 6.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_723d698f_14d333feed3__7f12
 LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
@@ -1510,7 +1456,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261227-3@swim-time
-DTSTAMP:20261226T210119Z
+DTSTAMP:20261227T210113Z
 DTSTART;TZID=Europe/Madrid:20261227T203000
 DTEND;TZID=Europe/Madrid:20261227T213000
 SUMMARY:Piscina (Tranquila 20:30–21:30)
@@ -1528,7 +1474,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261228-1@swim-time
-DTSTAMP:20261226T210119Z
+DTSTAMP:20261227T210113Z
 DTSTART;TZID=Europe/Madrid:20261228T130000
 DTEND;TZID=Europe/Madrid:20261228T170000
 SUMMARY:Piscina (Tranquila 13:00–17:00)
@@ -1547,7 +1493,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261229-1@swim-time
-DTSTAMP:20261226T210119Z
+DTSTAMP:20261227T210113Z
 DTSTART;TZID=Europe/Madrid:20261229T133000
 DTEND;TZID=Europe/Madrid:20261229T170000
 SUMMARY:Piscina (Tranquila 13:30–17:00)
@@ -1566,7 +1512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261229-2@swim-time
-DTSTAMP:20261226T210119Z
+DTSTAMP:20261227T210113Z
 DTSTART;TZID=Europe/Madrid:20261229T113000
 DTEND;TZID=Europe/Madrid:20261229T130000
 SUMMARY:Piscina (Tranquila 11:30–13:00)
@@ -1584,7 +1530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261229-3@swim-time
-DTSTAMP:20261226T210119Z
+DTSTAMP:20261227T210113Z
 DTSTART;TZID=Europe/Madrid:20261229T203000
 DTEND;TZID=Europe/Madrid:20261229T213000
 SUMMARY:Piscina (Tranquila 20:30–21:30)
@@ -1602,7 +1548,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261230-1@swim-time
-DTSTAMP:20261226T210119Z
+DTSTAMP:20261227T210113Z
 DTSTART;TZID=Europe/Madrid:20261230T130000
 DTEND;TZID=Europe/Madrid:20261230T170000
 SUMMARY:Piscina (Tranquila 13:00–17:00)
@@ -1621,7 +1567,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261231-1@swim-time
-DTSTAMP:20261226T210119Z
+DTSTAMP:20261227T210113Z
 DTSTART;TZID=Europe/Madrid:20261231T133000
 DTEND;TZID=Europe/Madrid:20261231T143000
 SUMMARY:Piscina (Tranquila 13:30–14:30)
@@ -1639,7 +1585,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261231-2@swim-time
-DTSTAMP:20261226T210119Z
+DTSTAMP:20261227T210113Z
 DTSTART;TZID=Europe/Madrid:20261231T113000
 DTEND;TZID=Europe/Madrid:20261231T130000
 SUMMARY:Piscina (Tranquila 11:30–13:00)
@@ -1657,11 +1603,66 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:salburua-20261231-3@swim-time
-DTSTAMP:20261226T210119Z
+DTSTAMP:20261227T210113Z
 DTSTART;TZID=Europe/Madrid:20261231T080000
 DTEND;TZID=Europe/Madrid:20261231T090000
 SUMMARY:Piscina (Tranquila 08:00–09:00)
 DESCRIPTION:C.C. Salburua: un jueves típico hay unas 15 personas (aforo 18
+ 0).
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_723d698f_14d333feed3__7f12
+LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
+ 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
+ "C.C. Salburua":geo:42.84395,-2.65129
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:salburua-20270102-1@swim-time
+DTSTAMP:20261227T210113Z
+DTSTART;TZID=Europe/Madrid:20270102T193000
+DTEND;TZID=Europe/Madrid:20270102T213000
+SUMMARY:Piscina (Tranquila 19:30–21:30)
+DESCRIPTION:C.C. Salburua: un sábado típico hay unas 9 personas (aforo 18
+ 0). La hora más tranquila es 20:00–21:00\, con unas 8. Es el momento m
+ ás tranquilo del día.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_723d698f_14d333feed3__7f12
+LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
+ 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
+ "C.C. Salburua":geo:42.84395,-2.65129
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:salburua-20270102-2@swim-time
+DTSTAMP:20261227T210113Z
+DTSTART;TZID=Europe/Madrid:20270102T150000
+DTEND;TZID=Europe/Madrid:20270102T173000
+SUMMARY:Piscina (Tranquila 15:00–17:30)
+DESCRIPTION:C.C. Salburua: un sábado típico hay unas 10 personas (aforo 1
+ 80). La hora más tranquila es 15:30–16:30\, con unas 9.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u_723d698f_14d333feed3__7f12
+LOCATION:C.C. Salburua\nAvenida de Bratislava\, 2\, 01003 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenida de Bratislava, 2, 
+ 01003 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE=
+ "C.C. Salburua":geo:42.84395,-2.65129
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:salburua-20270102-3@swim-time
+DTSTAMP:20261227T210113Z
+DTSTART;TZID=Europe/Madrid:20270102T080000
+DTEND;TZID=Europe/Madrid:20270102T090000
+SUMMARY:Piscina (Tranquila 08:00–09:00)
+DESCRIPTION:C.C. Salburua: un sábado típico hay unas 9 personas (aforo 18
  0).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u_723d698f_14d333feed3__7f12
