@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:abetxuko-20261129-1@swim-time
-DTSTAMP:20261129T210133Z
-DTSTART;TZID=Europe/Madrid:20261129T153000
-DTEND;TZID=Europe/Madrid:20261129T163000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 6 personas en esta h
- ora (aforo 180). Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abetxuko-20261129-2@swim-time
-DTSTAMP:20261129T210133Z
-DTSTART;TZID=Europe/Madrid:20261129T080000
-DTEND;TZID=Europe/Madrid:20261129T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 6 personas en esta h
- ora (aforo 180). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:abetxuko-20261129-3@swim-time
-DTSTAMP:20261129T210133Z
-DTSTART;TZID=Europe/Madrid:20261129T180000
-DTEND;TZID=Europe/Madrid:20261129T190000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 8 personas en esta h
- ora (aforo 180). Es la 3ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_8_3_4_1
-LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
- 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
- . Abetxuko":geo:42.8755,-2.6752
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:abetxuko-20261130-1@swim-time
 DTSTAMP:20261130T210156Z
 DTSTART;TZID=Europe/Madrid:20261130T143000
@@ -1438,13 +1384,13 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261228-1@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20261228T133000
-DTEND;TZID=Europe/Madrid:20261228T160000
-SUMMARY:Piscina (Tranquila 13:30–16:00)
-DESCRIPTION:Pol. Abetxuko: un lunes típico hay unas 8 personas (aforo 180)
- . La hora más tranquila es 14:30–15:30\, con unas 6. Es el momento más
-  tranquilo del día.
+DTEND;TZID=Europe/Madrid:20261228T163000
+SUMMARY:Piscina (Tranquila 13:30–16:30)
+DESCRIPTION:Pol. Abetxuko: un lunes típico hay unas 10 personas (aforo 180
+ ). La hora más tranquila es 14:30–15:30\, con unas 8. Es el momento má
+ s tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
 LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
@@ -1457,10 +1403,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261228-2@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20261228T080000
-DTEND;TZID=Europe/Madrid:20261228T100000
-SUMMARY:Piscina (Tranquila 08:00–10:00)
+DTEND;TZID=Europe/Madrid:20261228T093000
+SUMMARY:Piscina (Tranquila 08:00–09:30)
 DESCRIPTION:Pol. Abetxuko: un lunes típico hay unas 10 personas (aforo 180
  ). La hora más tranquila es 08:00–09:00\, con unas 9.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
@@ -1475,7 +1421,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261229-1@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20261229T080000
 DTEND;TZID=Europe/Madrid:20261229T093000
 SUMMARY:Piscina (Tranquila 08:00–09:30)
@@ -1494,7 +1440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261229-2@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20261229T130000
 DTEND;TZID=Europe/Madrid:20261229T163000
 SUMMARY:Piscina (Tranquila 13:00–16:30)
@@ -1512,7 +1458,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261230-1@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20261230T080000
 DTEND;TZID=Europe/Madrid:20261230T100000
 SUMMARY:Piscina (Tranquila 08:00–10:00)
@@ -1531,7 +1477,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261230-2@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20261230T140000
 DTEND;TZID=Europe/Madrid:20261230T163000
 SUMMARY:Piscina (Tranquila 14:00–16:30)
@@ -1549,7 +1495,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261231-1@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20261231T080000
 DTEND;TZID=Europe/Madrid:20261231T093000
 SUMMARY:Piscina (Tranquila 08:00–09:30)
@@ -1568,7 +1514,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20261231-2@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20261231T130000
 DTEND;TZID=Europe/Madrid:20261231T143000
 SUMMARY:Piscina (Tranquila 13:00–14:30)
@@ -1586,7 +1532,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20270102-1@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20270102T140000
 DTEND;TZID=Europe/Madrid:20270102T170000
 SUMMARY:Piscina (Tranquila 14:00–17:00)
@@ -1604,7 +1550,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20270102-2@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20270102T203000
 DTEND;TZID=Europe/Madrid:20270102T213000
 SUMMARY:Piscina (Tranquila 20:30–21:30)
@@ -1622,11 +1568,48 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:abetxuko-20270102-3@swim-time
-DTSTAMP:20261227T210113Z
+DTSTAMP:20261228T210126Z
 DTSTART;TZID=Europe/Madrid:20270102T080000
 DTEND;TZID=Europe/Madrid:20270102T090000
 SUMMARY:Piscina (Tranquila 08:00–09:00)
 DESCRIPTION:Pol. Abetxuko: un sábado típico hay unas 7 personas (aforo 18
+ 0).
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_8_3_4_1
+LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
+ 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
+ . Abetxuko":geo:42.8755,-2.6752
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:abetxuko-20270103-1@swim-time
+DTSTAMP:20261228T210126Z
+DTSTART;TZID=Europe/Madrid:20270103T143000
+DTEND;TZID=Europe/Madrid:20270103T180000
+SUMMARY:Piscina (Tranquila 14:30–18:00)
+DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 6 personas (aforo 18
+ 0). La hora más tranquila es 15:00–16:00\, con unas 5. Es el momento m
+ ás tranquilo del día.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_8_3_4_1
+LOCATION:Pol. Abetxuko\nCalle La Ribera\, 3-F\, 01013 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle La Ribera, 3-F, 0101
+ 3 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="Pol
+ . Abetxuko":geo:42.8755,-2.6752
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:abetxuko-20270103-2@swim-time
+DTSTAMP:20261228T210126Z
+DTSTART;TZID=Europe/Madrid:20270103T080000
+DTEND;TZID=Europe/Madrid:20270103T090000
+SUMMARY:Piscina (Tranquila 08:00–09:00)
+DESCRIPTION:Pol. Abetxuko: un domingo típico hay unas 6 personas (aforo 18
  0).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_8_3_4_1
