@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ibaiondo-20261201-1@swim-time
-DTSTAMP:20261201T210221Z
-DTSTART;TZID=Europe/Madrid:20261201T143000
-DTEND;TZID=Europe/Madrid:20261201T153000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 18 personas en esta h
- ora (aforo 250). Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261201-2@swim-time
-DTSTAMP:20261201T210221Z
-DTSTART;TZID=Europe/Madrid:20261201T080000
-DTEND;TZID=Europe/Madrid:20261201T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 20 personas en esta h
- ora (aforo 250). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ibaiondo-20261201-3@swim-time
-DTSTAMP:20261201T210221Z
-DTSTART;TZID=Europe/Madrid:20261201T123000
-DTEND;TZID=Europe/Madrid:20261201T133000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 28 personas en esta h
- ora (aforo 250). Es la 3ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=u4b8944ec_12823c2e791__7fbe
-LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
- 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
- . Ibaiondo":geo:42.86816,-2.69609
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ibaiondo-20261202-1@swim-time
 DTSTAMP:20261202T210217Z
 DTSTART;TZID=Europe/Madrid:20261202T140000
@@ -1369,11 +1315,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261230-1@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20261230T130000
 DTEND;TZID=Europe/Madrid:20261230T163000
 SUMMARY:Piscina (Tranquila 13:00–16:30)
-DESCRIPTION:C.C. Ibaiondo: un miércoles típico hay unas 20 personas (afor
+DESCRIPTION:C.C. Ibaiondo: un miércoles típico hay unas 21 personas (afor
  o 250). La hora más tranquila es 14:00–15:00\, con unas 16. Es el momen
  to más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
@@ -1388,11 +1334,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261230-2@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20261230T080000
 DTEND;TZID=Europe/Madrid:20261230T090000
 SUMMARY:Piscina (Tranquila 08:00–09:00)
-DESCRIPTION:C.C. Ibaiondo: un miércoles típico hay unas 21 personas (afor
+DESCRIPTION:C.C. Ibaiondo: un miércoles típico hay unas 20 personas (afor
  o 250).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
@@ -1406,7 +1352,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261231-1@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20261231T130000
 DTEND;TZID=Europe/Madrid:20261231T143000
 SUMMARY:Piscina (Tranquila 13:00–14:30)
@@ -1425,7 +1371,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261231-2@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20261231T080000
 DTEND;TZID=Europe/Madrid:20261231T090000
 SUMMARY:Piscina (Tranquila 08:00–09:00)
@@ -1443,7 +1389,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20261231-3@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20261231T093000
 DTEND;TZID=Europe/Madrid:20261231T103000
 SUMMARY:Piscina (Tranquila 09:30–10:30)
@@ -1461,7 +1407,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20270102-1@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20270102T080000
 DTEND;TZID=Europe/Madrid:20270102T103000
 SUMMARY:Piscina (Tranquila 08:00–10:30)
@@ -1480,7 +1426,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20270102-2@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20270102T150000
 DTEND;TZID=Europe/Madrid:20270102T173000
 SUMMARY:Piscina (Tranquila 15:00–17:30)
@@ -1498,7 +1444,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20270103-1@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20270103T080000
 DTEND;TZID=Europe/Madrid:20270103T103000
 SUMMARY:Piscina (Tranquila 08:00–10:30)
@@ -1517,7 +1463,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20270103-2@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20270103T150000
 DTEND;TZID=Europe/Madrid:20270103T170000
 SUMMARY:Piscina (Tranquila 15:00–17:00)
@@ -1535,7 +1481,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20270104-1@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20270104T133000
 DTEND;TZID=Europe/Madrid:20270104T170000
 SUMMARY:Piscina (Tranquila 13:30–17:00)
@@ -1554,12 +1500,49 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ibaiondo-20270104-2@swim-time
-DTSTAMP:20261229T210127Z
+DTSTAMP:20261230T210145Z
 DTSTART;TZID=Europe/Madrid:20270104T080000
 DTEND;TZID=Europe/Madrid:20270104T090000
 SUMMARY:Piscina (Tranquila 08:00–09:00)
 DESCRIPTION:C.C. Ibaiondo: un lunes típico hay unas 23 personas (aforo 250
  ).
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u4b8944ec_12823c2e791__7fbe
+LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
+ 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
+ . Ibaiondo":geo:42.86816,-2.69609
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibaiondo-20270105-1@swim-time
+DTSTAMP:20261230T210145Z
+DTSTART;TZID=Europe/Madrid:20270105T133000
+DTEND;TZID=Europe/Madrid:20270105T170000
+SUMMARY:Piscina (Tranquila 13:30–17:00)
+DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 19 personas (aforo 25
+ 0). La hora más tranquila es 15:00–16:00\, con unas 16. Es el momento m
+ ás tranquilo del día.
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=u4b8944ec_12823c2e791__7fbe
+LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Landaberde, 31, 0101
+ 0 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITLE="C.C
+ . Ibaiondo":geo:42.86816,-2.69609
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ibaiondo-20270105-2@swim-time
+DTSTAMP:20261230T210145Z
+DTSTART;TZID=Europe/Madrid:20270105T080000
+DTEND;TZID=Europe/Madrid:20270105T090000
+SUMMARY:Piscina (Tranquila 08:00–09:00)
+DESCRIPTION:C.C. Ibaiondo: un martes típico hay unas 20 personas (aforo 25
+ 0).
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=u4b8944ec_12823c2e791__7fbe
 LOCATION:C.C. Ibaiondo\nCalle Landaberde\, 31\, 01010 Vitoria-Gasteiz
