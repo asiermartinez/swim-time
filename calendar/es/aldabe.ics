@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:aldabe-20261202-1@swim-time
-DTSTAMP:20261202T210217Z
-DTSTART;TZID=Europe/Madrid:20261202T080000
-DTEND;TZID=Europe/Madrid:20261202T090000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Aldabe: un miércoles típico hay unas 18 personas en esta
-  hora (aforo 170). Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_7_4_2
-LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Portal de Arriaga, 1
- A, 01012 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TIT
- LE="C.C. Aldabe":geo:42.85228,-2.67335
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:aldabe-20261202-2@swim-time
-DTSTAMP:20261202T210217Z
-DTSTART;TZID=Europe/Madrid:20261202T143000
-DTEND;TZID=Europe/Madrid:20261202T153000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Aldabe: un miércoles típico hay unas 18 personas en esta
-  hora (aforo 170). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_7_4_2
-LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Portal de Arriaga, 1
- A, 01012 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TIT
- LE="C.C. Aldabe":geo:42.85228,-2.67335
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:aldabe-20261202-3@swim-time
-DTSTAMP:20261202T210217Z
-DTSTART;TZID=Europe/Madrid:20261202T100000
-DTEND;TZID=Europe/Madrid:20261202T110000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Aldabe: un miércoles típico hay unas 20 personas en esta
-  hora (aforo 170). Es la 3ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_7_4_2
-LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Portal de Arriaga, 1
- A, 01012 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TIT
- LE="C.C. Aldabe":geo:42.85228,-2.67335
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:aldabe-20261203-1@swim-time
 DTSTAMP:20261203T210210Z
 DTSTART;TZID=Europe/Madrid:20261203T140000
@@ -1510,11 +1456,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261231-1@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20261231T080000
 DTEND;TZID=Europe/Madrid:20261231T090000
 SUMMARY:Piscina (Tranquila 08:00–09:00)
-DESCRIPTION:C.C. Aldabe: un jueves típico hay unas 13 personas (aforo 170)
+DESCRIPTION:C.C. Aldabe: un jueves típico hay unas 12 personas (aforo 170)
  . Es el momento más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
@@ -1528,12 +1474,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261231-2@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20261231T130000
 DTEND;TZID=Europe/Madrid:20261231T143000
 SUMMARY:Piscina (Tranquila 13:00–14:30)
-DESCRIPTION:C.C. Aldabe: un jueves típico hay unas 14 personas (aforo 170)
- . La hora más tranquila es 13:30–14:30\, con unas 13.
+DESCRIPTION:C.C. Aldabe: un jueves típico hay unas 13 personas (aforo 170)
+ . La hora más tranquila es 13:30–14:30\, con unas 12.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_7_4_2
 LOCATION:C.C. Aldabe\nCalle Portal de Arriaga\, 1A\, 01012 Vitoria-Gasteiz
@@ -1546,7 +1492,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-20261231-3@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20261231T100000
 DTEND;TZID=Europe/Madrid:20261231T110000
 SUMMARY:Piscina (Tranquila 10:00–11:00)
@@ -1564,7 +1510,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aldabe-closed-20270101@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Piscina cerrada por obras

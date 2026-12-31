@@ -12,8 +12,8 @@ Each row is a typical day: the line shows the occupancy of each slot and the str
 
 <p>
 <img src="charts/en/summary/hours.svg" alt="Hours of the day">
-<a href="#cc-zabalgana"><img src="charts/en/summary/zabalgana.svg" alt="Typical occupancy of C.C. Zabalgana"></a>
 <a href="#pol-abetxuko"><img src="charts/en/summary/abetxuko.svg" alt="Typical occupancy of Pol. Abetxuko"></a>
+<a href="#cc-zabalgana"><img src="charts/en/summary/zabalgana.svg" alt="Typical occupancy of C.C. Zabalgana"></a>
 <a href="#cc-salburua"><img src="charts/en/summary/salburua.svg" alt="Typical occupancy of C.C. Salburua"></a>
 <a href="#cc-hegoalde"><img src="charts/en/summary/hegoalde.svg" alt="Typical occupancy of C.C. Hegoalde"></a>
 <a href="#cc-lakua"><img src="charts/en/summary/lakua.svg" alt="Typical occupancy of C.C. Lakua"></a>
@@ -26,14 +26,14 @@ Each row is a typical day: the line shows the occupancy of each slot and the str
 </p>
 
 
-## C.C. Zabalgana
-
-![Typical occupancy of C.C. Zabalgana](charts/en/zabalgana.svg)
-
-
 ## Pol. Abetxuko
 
 ![Typical occupancy of Pol. Abetxuko](charts/en/abetxuko.svg)
+
+
+## C.C. Zabalgana
+
+![Typical occupancy of C.C. Zabalgana](charts/en/zabalgana.svg)
 
 
 ## C.C. Salburua
@@ -86,4 +86,4 @@ The Olympic pool is set up as 50 metres (10 lanes) on Fridays from 15:00 to 21:3
 
 Closed for building works since 23 June 2025, until further notice.
 
-<sub>Updated 30/12/2026 22:01 · Sampled every 15 min during opening hours</sub>
+<sub>Updated 31/12/2026 22:01 · Sampled every 15 min during opening hours</sub>

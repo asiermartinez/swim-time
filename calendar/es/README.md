@@ -8,8 +8,8 @@ Suscríbete a una piscina para ver en tu calendario sus horas tranquilas de la p
 
 | Piscina | Enlace |
 |---|---|
-| C.C. Zabalgana | https://raw.githubusercontent.com/asiermartinez/swim-time/main/calendar/es/zabalgana.ics |
 | Pol. Abetxuko | https://raw.githubusercontent.com/asiermartinez/swim-time/main/calendar/es/abetxuko.ics |
+| C.C. Zabalgana | https://raw.githubusercontent.com/asiermartinez/swim-time/main/calendar/es/zabalgana.ics |
 | C.C. Salburua | https://raw.githubusercontent.com/asiermartinez/swim-time/main/calendar/es/salburua.ics |
 | C.C. Hegoalde | https://raw.githubusercontent.com/asiermartinez/swim-time/main/calendar/es/hegoalde.ics |
 | C.C. Lakua | https://raw.githubusercontent.com/asiermartinez/swim-time/main/calendar/es/lakua.ics |

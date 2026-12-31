@@ -12,8 +12,8 @@ Cada fila es un día típico: la línea muestra la ocupación de cada franja y l
 
 <p>
 <img src="../charts/es/summary/hours.svg" alt="Horas del día">
-<a href="#cc-zabalgana"><img src="../charts/es/summary/zabalgana.svg" alt="Ocupación típica de C.C. Zabalgana"></a>
 <a href="#pol-abetxuko"><img src="../charts/es/summary/abetxuko.svg" alt="Ocupación típica de Pol. Abetxuko"></a>
+<a href="#cc-zabalgana"><img src="../charts/es/summary/zabalgana.svg" alt="Ocupación típica de C.C. Zabalgana"></a>
 <a href="#cc-salburua"><img src="../charts/es/summary/salburua.svg" alt="Ocupación típica de C.C. Salburua"></a>
 <a href="#cc-hegoalde"><img src="../charts/es/summary/hegoalde.svg" alt="Ocupación típica de C.C. Hegoalde"></a>
 <a href="#cc-lakua"><img src="../charts/es/summary/lakua.svg" alt="Ocupación típica de C.C. Lakua"></a>
@@ -26,14 +26,14 @@ Cada fila es un día típico: la línea muestra la ocupación de cada franja y l
 </p>
 
 
-## C.C. Zabalgana
-
-![Ocupación típica de C.C. Zabalgana](../charts/es/zabalgana.svg)
-
-
 ## Pol. Abetxuko
 
 ![Ocupación típica de Pol. Abetxuko](../charts/es/abetxuko.svg)
+
+
+## C.C. Zabalgana
+
+![Ocupación típica de C.C. Zabalgana](../charts/es/zabalgana.svg)
 
 
 ## C.C. Salburua
@@ -86,4 +86,4 @@ La piscina olímpica se configura en 50 metros (10 calles) los viernes de 15:00 
 
 Cerrada por obras desde el 23 de junio de 2025, hasta nuevo aviso.
 
-<sub>Actualizado el 30/12/2026 22:01 · Muestreo cada 15 min en horario de apertura</sub>
+<sub>Actualizado el 31/12/2026 22:01 · Muestreo cada 15 min en horario de apertura</sub>

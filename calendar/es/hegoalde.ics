@@ -27,60 +27,6 @@ TZOFFSETTO:+0100
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:hegoalde-20261202-1@swim-time
-DTSTAMP:20261202T210217Z
-DTSTART;TZID=Europe/Madrid:20261202T143000
-DTEND;TZID=Europe/Madrid:20261202T153000
-SUMMARY:Piscina (Hora tranquila #1)
-DESCRIPTION:C.C. Hegoalde: un miércoles típico hay unas 11 personas en es
- ta hora (aforo 145). Es la 1ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_8_4_3
-LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Alberto Schommer, 10
- , 01006 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITL
- E="C.C. Hegoalde":geo:42.83659,-2.66686
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hegoalde-20261202-2@swim-time
-DTSTAMP:20261202T210217Z
-DTSTART;TZID=Europe/Madrid:20261202T080000
-DTEND;TZID=Europe/Madrid:20261202T090000
-SUMMARY:Piscina (Hora tranquila #2)
-DESCRIPTION:C.C. Hegoalde: un miércoles típico hay unas 16 personas en es
- ta hora (aforo 145). Es la 2ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_8_4_3
-LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Alberto Schommer, 10
- , 01006 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITL
- E="C.C. Hegoalde":geo:42.83659,-2.66686
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hegoalde-20261202-3@swim-time
-DTSTAMP:20261202T210217Z
-DTSTART;TZID=Europe/Madrid:20261202T203000
-DTEND;TZID=Europe/Madrid:20261202T213000
-SUMMARY:Piscina (Hora tranquila #3)
-DESCRIPTION:C.C. Hegoalde: un miércoles típico hay unas 25 personas en es
- ta hora (aforo 145). Es la 3ª hora más tranquila del día.
-URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
- uid=entuo_1_8_4_3
-LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Alberto Schommer, 10
- , 01006 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITL
- E="C.C. Hegoalde":geo:42.83659,-2.66686
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:hegoalde-20261203-1@swim-time
 DTSTAMP:20261203T210210Z
 DTSTART;TZID=Europe/Madrid:20261203T140000
@@ -1334,13 +1280,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261231-1@swim-time
-DTSTAMP:20261230T210145Z
-DTSTART;TZID=Europe/Madrid:20261231T120000
-DTEND;TZID=Europe/Madrid:20261231T143000
-SUMMARY:Piscina (Tranquila 12:00–14:30)
-DESCRIPTION:C.C. Hegoalde: un jueves típico hay unas 18 personas (aforo 14
- 5). La hora más tranquila es 13:30–14:30\, con unas 15. Es el momento m
- ás tranquilo del día.
+DTSTAMP:20261231T210110Z
+DTSTART;TZID=Europe/Madrid:20261231T080000
+DTEND;TZID=Europe/Madrid:20261231T090000
+SUMMARY:Piscina (Tranquila 08:00–09:00)
+DESCRIPTION:C.C. Hegoalde: un jueves típico hay unas 15 personas (aforo 14
+ 5). Es el momento más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_8_4_3
 LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
@@ -1353,12 +1298,12 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20261231-2@swim-time
-DTSTAMP:20261230T210145Z
-DTSTART;TZID=Europe/Madrid:20261231T080000
-DTEND;TZID=Europe/Madrid:20261231T090000
-SUMMARY:Piscina (Tranquila 08:00–09:00)
-DESCRIPTION:C.C. Hegoalde: un jueves típico hay unas 16 personas (aforo 14
- 5).
+DTSTAMP:20261231T210110Z
+DTSTART;TZID=Europe/Madrid:20261231T120000
+DTEND;TZID=Europe/Madrid:20261231T143000
+SUMMARY:Piscina (Tranquila 12:00–14:30)
+DESCRIPTION:C.C. Hegoalde: un jueves típico hay unas 19 personas (aforo 14
+ 5). La hora más tranquila es 13:30–14:30\, con unas 16.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_8_4_3
 LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
@@ -1371,7 +1316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20270102-1@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20270102T153000
 DTEND;TZID=Europe/Madrid:20270102T190000
 SUMMARY:Piscina (Tranquila 15:30–19:00)
@@ -1390,7 +1335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20270102-2@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20270102T203000
 DTEND;TZID=Europe/Madrid:20270102T213000
 SUMMARY:Piscina (Tranquila 20:30–21:30)
@@ -1408,7 +1353,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20270103-1@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20270103T143000
 DTEND;TZID=Europe/Madrid:20270103T183000
 SUMMARY:Piscina (Tranquila 14:30–18:30)
@@ -1427,7 +1372,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20270104-1@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20270104T080000
 DTEND;TZID=Europe/Madrid:20270104T100000
 SUMMARY:Piscina (Tranquila 08:00–10:00)
@@ -1446,7 +1391,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20270104-2@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20270104T133000
 DTEND;TZID=Europe/Madrid:20270104T160000
 SUMMARY:Piscina (Tranquila 13:30–16:00)
@@ -1464,7 +1409,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20270105-1@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20270105T130000
 DTEND;TZID=Europe/Madrid:20270105T163000
 SUMMARY:Piscina (Tranquila 13:00–16:30)
@@ -1483,12 +1428,31 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hegoalde-20270105-2@swim-time
-DTSTAMP:20261230T210145Z
+DTSTAMP:20261231T210110Z
 DTSTART;TZID=Europe/Madrid:20270105T080000
 DTEND;TZID=Europe/Madrid:20270105T090000
 SUMMARY:Piscina (Tranquila 08:00–09:00)
 DESCRIPTION:C.C. Hegoalde: un martes típico hay unas 15 personas (aforo 14
  5).
+URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
+ uid=entuo_1_8_4_3
+LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Calle Alberto Schommer, 10
+ , 01006 Vitoria-Gasteiz";X-APPLE-RADIUS=70;X-APPLE-REFERENCEFRAME=1;X-TITL
+ E="C.C. Hegoalde":geo:42.83659,-2.66686
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:ENABLED
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hegoalde-20270106-1@swim-time
+DTSTAMP:20261231T210110Z
+DTSTART;TZID=Europe/Madrid:20270106T143000
+DTEND;TZID=Europe/Madrid:20270106T183000
+SUMMARY:Piscina (Tranquila 14:30–18:30)
+DESCRIPTION:C.C. Hegoalde: festivo. Un domingo típico hay unas 6 personas 
+ (aforo 145). La hora más tranquila es 14:30–15:30\, con unas 5. Es el m
+ omento más tranquilo del día.
 URL:https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&
  uid=entuo_1_8_4_3
 LOCATION:C.C. Hegoalde\nCalle Alberto Schommer\, 10\, 01006 Vitoria-Gasteiz
